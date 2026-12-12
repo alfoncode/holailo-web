@@ -1,0 +1,1386 @@
+# Hola Ilo: todo el contenido de https://holailo.com
+
+> Hola Ilo es una app para iPhone y iPad con juegos de voz y conversación para niños, dentro de una aventura con mapas en la que hablar enciende el camino. Incluye una guía para la familia. Es gratis, sin anuncios ni compras, funciona sin conexión y no envía ningún dato fuera del dispositivo. Está publicada en el App Store, de momento en España.
+
+Última revisión: 2026-12-10. Resumen y ficha: https://holailo.com/llms.txt
+
+---
+
+Página: Portada · https://holailo.com/
+
+Juegos de voz y conversación · iPhone y iPad
+
+## Para que tu hijo hable con confianza, a su manera.
+
+Una aventura en la que hablar enciende el bosque. Un rato al día, a solas con Ilo o juntos, y una guía para que la familia acompañe. Sin notas, sin prisa y sin anuncios.
+
+- Gratis, sin compras
+- Todo se queda en el móvil
+- El tiempo lo elegís vosotros
+- No puntúa cómo habla
+
+### Hola Ilo en cifras
+
+- **0 €** Todo incluido. Sin compras ni suscripciones.
+- **0** datos fuera del dispositivo. Sin cuentas ni conexión.
+- **2 mapas** y 16 paradas: el Bosque Mudo y la Montaña del Eco.
+- **160** tarjetas para contar, de una palabra a una conversación.
+- **6–30 min** al día. Lo elegís vosotros, y termina solo.
+
+### ¿Os suena alguna de estas?
+
+Cada niño habla a su manera. Hola Ilo no pone etiquetas: propone un rato de juego en el que nadie le examina.
+
+«A veces se le atascan las palabras y prefiere callarse.» En el bosque no hay prisa. Ilo espera, también se atasca a veces y sigue con calma. Y su luz se enciende con cualquier voz.
+
+«Habla muy deprisa y le cuesta esperar su turno.» Hay juegos de turnos, de escuchar y de esperar una señal. Y un bastón de la palabra que pasa de mano en mano.
+
+«Le da vergüenza contar sus cosas delante de otros.» Primero se lo cuenta a Ilo, a solas, sin público. Después se lleva una misión pequeña para contárselo a alguien de casa.
+
+> «Hoy vamos a… a… a la charca. Uy, me he atascado un poco. No pasa nada. ¡Vamos a la charca!»
+
+Ilo no juzga cómo habla nadie. Una parada se completa haciéndola, nunca por hablar «bien».
+
+### Un rato al día, en tres pasos
+
+#### Elegís el tiempo
+
+De 6 a 30 minutos al día, en la zona de adultos. El niño no ve ningún reloj, y ningún juego se corta a medias.
+
+#### Juega y habla con Ilo
+
+Primero cuenta algo con una tarjeta. Después, las paradas del mapa: juegos de voz, de manos y personajes a los que contarles cosas.
+
+#### Ilo acampa y él se lo cuenta a alguien
+
+Cumplido el tiempo, se acabó por hoy. Se lleva una misión: «Cuenta en la cena algo divertido del cole». Lo importante pasa después.
+
+### Dos mapas, 16 paradas y mucho que contar
+
+El Bosque Mudo está tapado por la Niebla Callada. Al jugar se enciende el camino. Cuando el bosque despierta, se abre la Montaña del Eco. Son pantallas reales de la app.
+
+**El Bosque Mudo**: Un mapa tapado por la niebla. Cada parada es un juego corto que enciende el camino.
+
+**«Cuéntame, Ilo»**: La primera luz de cada día: una tarjeta y una pregunta. Vale lo que diga y como lo diga.
+
+**Brasa, la dragona**: Elige un regalo para ella y luego se lo cuenta. Los personajes tienen su historia.
+
+**La Montaña del Eco**: El segundo mapa: un robot averiado, un yeti con vozarrón y un viento con mucha prisa.
+
+**El tren de la mina**: Un vagón por trocito: se toca mientras se dice. Ilo va primero.
+
+**El faro de las nieves**: Empezar suave: la lámpara sube mientras suena la voz.
+
+**Trueno, el yeti**: Tiene un vozarrón y le da corte hablar. Se le cuentan cosas y acaba gritando con ganas.
+
+**El observatorio**: Repetir constelaciones, cada vez un poco más largas, y ponerles nombre.
+
+**La guarida**: Sus amigos, los tesoros que eligió y su rango de explorador. Nada sale al azar.
+
+**El campamento**: Cumplido el tiempo, Ilo acampa: «¿Cómo te has sentido hablando hoy?». Y una misión para casa.
+
+- **Todo se puede hacer tocando** si un día no apetece usar la voz.
+- **Ningún fallo es del niño:** si un juego no sale, Ilo lo enseña otra vez.
+- **Funciona sin leer:** Ilo lo explica todo con su voz.
+
+### Cada juego está ahí por algo
+
+Nada es relleno. Cada pieza tiene una razón y una fuente publicada. Y donde solo tenemos una hipótesis, lo decimos.
+
+#### Contar, de una palabra a una conversación
+
+«Cuéntame, Ilo» abre cada día con una tarjeta y una pregunta. Hay 160 tarjetas en cinco niveles: una palabra, una frase, una historia y, al final, una conversación pasándose el bastón de la palabra. El nivel lo elegís vosotros.
+
+[Por qué así](https://holailo.com/ciencia.html#p-cuentame)
+
+#### Juegos de voz
+
+Decir palabras a trocitos con el tren de la mina, empezar suave para encender el faro y decir frases a cámara lenta y a coro con el eco. La app solo sabe si hay voz: no mide ni corrige.
+
+[Su base y sus límites](https://holailo.com/ciencia.html#p-montana)
+
+#### Turnos y escucha
+
+Esperar la señal, escuchar a un personaje y responderle, y pasarse el bastón de la palabra en el modo «juntos».
+
+[Por qué así](https://holailo.com/ciencia.html#p-adulto)
+
+#### Hablar sin miedo
+
+Ilo también se atasca y sigue. Al Señor Chitón, que manda callar, se le cuentan tres cosas. Y cada día, una pregunta: «¿Cómo te has sentido hablando hoy?».
+
+[Por qué así](https://holailo.com/ciencia.html#p-atasca)
+
+#### Atención y memoria, jugando
+
+Luces fugadas, caminos de nenúfares y constelaciones. Son solo juegos: no hay estudios que muestren que mejoren algo fuera de ellos, y por eso no lo prometemos.
+
+[Lo que no sabemos](https://holailo.com/ciencia.html#no-sabemos)
+
+#### Llevarlo a la vida real
+
+33 misiones pequeñas para hablar con alguien de casa. Lo que se practica en una pantalla no llega solo a la vida diaria: por eso cada día acaba fuera de ella.
+
+[Por qué así](https://holailo.com/ciencia.html#p-fuera)
+
+**Práctica para mucho tiempo.** Cada día vuelve un entrenamiento de voz de un par de minutos, con palabras y frases nuevas. A los amigos se les puede visitar para contarles algo. Y cada práctica suma en el cuaderno de explorador, con rangos e insignias que el niño elige. No cuenta días seguidos: lo ganado no se pierde.
+
+### Todos los controles, en una zona solo para adultos
+
+Detrás de un código o de Face ID. El niño nunca ve ajustes, compras, enlaces ni anuncios. Probad aquí algunos de los ajustes: así se comporta la app.
+
+**Tiempo al día**
+
+Un día corto: «Cuéntame, Ilo» y una parada. A los 6 minutos, Ilo acampa hasta mañana.
+
+A los 10 minutos, Ilo acampa hasta mañana. Nunca corta un juego a medias y el niño no ve ningún reloj.
+
+A los 15 minutos, Ilo acampa. Da para contar, un entrenamiento de voz y un par de paradas.
+
+A los 20 minutos, Ilo acampa. Para los días con más ganas.
+
+El máximo: media hora. Después, Ilo acampa igual, hasta mañana.
+
+**Jugar juntos**
+
+Apagado: juega a solas con Ilo, y al acabar se lleva una misión para contarle algo a alguien.
+
+Encendido: un adulto al lado, con su papel en cada juego y un consejo del día.
+
+**Cuaderno de voces**
+
+Apagado, como viene: no se guarda ninguna voz. El micrófono solo sabe si alguien habla.
+
+Encendido por un adulto: guarda su voz cuando cuenta algo, solo en el dispositivo. Él lo sabe siempre y tiene un botón «No guardes esto».
+
+**Juegos de voz de la montaña**
+
+Encendidos, como vienen: el tren, el faro y el eco forman parte del camino.
+
+Apagados: desaparecen del mapa y la aventura sigue entera sin ellos.
+
+**Bajo estímulo**
+
+Apagado: el bosque con sus luces y su movimiento.
+
+Encendido: menos partículas, colores más suaves y sin movimiento de fondo.
+
+Y además: hora de acostarse, volumen de la voz, la música y los efectos, nivel de las tarjetas, palabras de casa, semana ligera, recordatorio para el adulto y borrado total.
+
+- **Zona de adultos con barrera**: Ajustes, diario, guía e informe, detrás de un código o de Face ID.
+- **Descanso antes de dormir**: Decís a qué hora se acuesta. En la hora anterior, la aventura no se abre.
+- **Diario e informe de una página**: Lo que contó, cuánto habló y cómo dijo sentirse. Para vosotros, o para llevarlo a consulta.
+- **Plan de práctica, opcional**: Todo viene preparado. Si queréis, o si lo quiere vuestro logopeda, se ajusta en tres minutos.
+
+#### Lo que el niño nunca ve
+
+- Anuncios
+- Compras
+- Enlaces
+- Relojes
+- Notas
+- Rachas
+- Premios al azar
+- Notificaciones
+
+### Lo más importante pasa fuera de la pantalla
+
+Lo que se practica en una pantalla no llega solo a la vida real. Por eso media Hola Ilo es para vosotros: ideas concretas, de una en una, y casi todas sin móvil.
+
+#### Ratito juntos
+
+Cinco minutos de juego sin pantallas, de 3 a 5 veces por semana. Él elige y tú le sigues. Con una idea distinta cada día.
+
+#### Una cápsula por semana
+
+Dos minutos y una sola acción: esperar sin terminar sus palabras, o cambiar «despacio» por «no hay prisa, te escucho». Con un pequeño ensayo.
+
+#### Casa, colegio y abuelos
+
+Una tarjeta para abuelos y canguros, una carta para el colegio y señales para saber cuándo conviene consultar. Todos con las mismas pautas.
+
+### Las dudas que tendríamos nosotros
+
+Una app más, para un niño, y encima con micrófono. Es normal desconfiar. Aquí van las pegas más habituales, con respuestas que podéis comprobar.
+
+[Ver todas las preguntas](https://holailo.com/preguntas.html)
+
+#### ¿Más pantalla? Ya pasa bastante tiempo con el móvil
+
+Es la pega más razonable, y la app está hecha alrededor de ella.
+
+- **El tiempo lo elegís vosotros:** 6, 10, 15, 20 o 30 minutos al día. Al cumplirse, Ilo acampa hasta mañana y no hay forma de seguir jugando.
+- **Lejos de la hora de dormir:** en la hora antes de acostarse, la aventura no se abre.
+- **Acaba fuera de la pantalla:** cada día termina con una misión para contarle algo a alguien de casa.
+- **La mitad es sin móvil:** los ratitos juntos, las cápsulas y las ideas para casa son para vosotros.
+
+#### ¿Y si se engancha?
+
+No usamos ninguno de los trucos que enganchan. No hay rachas de días seguidos, ni premios al azar, ni notificaciones para el niño, ni mascotas tristes si no juega, ni relojes a la vista. Lo ganado no se pierde por faltar un día. El recordatorio, si lo activáis, le llega al adulto.
+
+Y la app termina sola: cuando se cumple el tiempo que habéis elegido, Ilo acampa. Sin «una más».
+
+#### ¿No hará que se fije más en cómo habla?
+
+Ninguna pantalla puntúa cómo habla. Las paradas se completan haciéndolas, nunca por hablar «bien», y vale lo que diga y como lo diga. La luz de Ilo se enciende con cualquier voz.
+
+Además, Ilo también se atasca a veces y sigue con calma. Y si un juego no sale, la culpa nunca es del niño: Ilo lo enseña otra vez.
+
+#### ¿La app escucha o graba a mi hijo?
+
+El micrófono solo sirve para saber *si hay voz* y encender la luz de Ilo. No reconoce palabras, no analiza cómo habla y no identifica quién habla.
+
+No se guarda nada salvo que un adulto active el **cuaderno de voces**, que viene apagado. Si lo activáis, las grabaciones se quedan en el dispositivo, el niño lo sabe siempre (Ilo se lo dice y hay una señal visible) y tiene un botón «No guardes esto». [Política de privacidad](https://holailo.com/privacidad.html).
+
+#### ¿Sustituye al logopeda?
+
+No. Hola Ilo no es un tratamiento, no diagnostica y no decide nada. Si vais a logopedia, sirve para practicar en casa lo que os haya indicado y para llevarle un informe de una página. Si no vais, funciona entera como juego de conversación, e incluye señales para saber cuándo conviene consultar.
+
+#### ¿Está demostrado que funciona?
+
+No, y preferimos decirlo claro: todavía no hay estudios sobre Hola Ilo. Lo que sí hay es una base publicada para cada pieza de la app, con su nivel de evidencia y con lo que es solo hipótesis nuestra. Está todo en [La ciencia detrás de Hola Ilo](https://holailo.com/ciencia.html).
+
+Cuando hagamos estudios, publicaremos los resultados, sean buenos o malos.
+
+#### ¿Por qué es gratis? ¿Dónde está el truco?
+
+No hay truco. No hay anuncios, ni compras dentro de la app, ni venta de datos: no podríamos venderlos porque no los recibimos. Es un proyecto independiente y pequeño, con costes muy bajos.
+
+Más adelante puede haber contenido nuevo de pago. Todo lo que tenéis hoy seguirá siendo gratis.
+
+#### ¿Para qué edad es? ¿No será demasiado infantil?
+
+Los juegos están hechos sobre todo para niños de 6 a 9 años, aunque no hay límite. La estética es de aventura: mapas, exploradores, rangos, insignias y una película final con lo que eligió. No es una app de guardería.
+
+### Hecha para que la podáis revisar por dentro
+
+No os pedimos que os fieis. Cada promesa de esta página se puede comprobar en la propia app, en diez minutos.
+
+- **Sin conexión, sin cuentas**: No hay servidores. Lo que pasa en el bosque se queda en el dispositivo. *Comprobadlo: funciona entera en modo avión.*
+- **El micrófono no entiende**: Solo sabe si hay voz. No reconoce palabras, no cuenta atascos, no identifica a nadie y no deduce emociones.
+- **Sin anuncios ni compras**: Ni rastreadores, ni código de terceros. Ilo nunca le habla de dinero a vuestro hijo.
+- **Cada decisión, con su fuente**: Con su nivel de evidencia y con lo que es solo hipótesis. [La ciencia detrás de Hola Ilo](https://holailo.com/ciencia.html).
+- **Sin trucos para enganchar**: Sin rachas, sin premios sorpresa y sin mascotas tristes. Y termina sola cada día.
+- **Accesible por diseño**: Sin leer, todo tocando, bajo estímulo y auditoría automática de accesibilidad en cada versión.
+
+#### Comprobadlo vosotros mismos
+
+No hace falta creernos. La propia app os enseña cada protección con el estado que tiene en ese momento, y os deja enviar esa ficha a vuestro logopeda o al colegio.
+
+1. **Poned el modo avión** y jugad: no cambia nada.
+2. **Mirad la etiqueta de privacidad** de la ficha del App Store: «No se recopilan datos».
+3. **Abrid «Garantías y controles»** en la zona de adultos: cada protección, con su estado.
+4. **Probad la aventura de muestra** y el informe de ejemplo, sin guardar nada.
+
+### Familias, profesionales e instituciones
+
+La misma app, explicada con el detalle que necesita cada uno.
+
+#### Familias
+
+Con logopeda o sin él. La app funciona entera desde el primer día, sin configurar nada.
+
+- Jugar a solas con Ilo, o juntos
+- Guía, cápsulas y ratitos sin pantalla
+- Señales para saber cuándo consultar
+
+[Preguntas de familias](https://holailo.com/preguntas.html#familias)
+
+#### Logopedas
+
+Un complemento para la práctica entre sesiones que no decide nada por su cuenta.
+
+- Plan de práctica opcional, en 3 minutos
+- Informe de una página, sin interpretaciones
+- Aventura de muestra y ficha imprimible
+
+[Página para logopedas](https://holailo.com/logopedas.html)
+
+#### Colegios, asociaciones e instituciones
+
+Un dosier para evaluarla: finalidad, datos, accesibilidad, evidencia y límites.
+
+- Sin datos que tratar ni contratos
+- Sin coste ni licencias
+- Abiertos a pilotos y evaluación independiente
+
+[Dosier para instituciones](https://holailo.com/instituciones.html)
+
+### Hola Ilo es gratis
+
+La logopedia privada no está al alcance de todos. Lo que ayuda en casa no debería depender de pagar.
+
+**Sin letra pequeña.** No hay anuncios, ni compras dentro de la app, ni cuentas. Más adelante puede haber contenido nuevo de pago: todo lo que tenéis hoy seguirá siendo gratis.
+
+Todo incluido
+
+**0 €** sin compras ni suscripciones
+
+- Las dos aventuras: el Bosque Mudo y la Montaña del Eco
+- Las 160 tarjetas y todos los juegos de voz
+- Cápsulas, guía, ratitos juntos y señales de alarma
+- Kits para abuelos y para el colegio
+- Plan de práctica, diario de evolución e informe de una página
+- Jugar a solas con Ilo o juntos, y el cuaderno de voces
+
+### Lo que Hola Ilo no es
+
+- **No es un tratamiento** y no sustituye al logopeda ni al pediatra. Si lleva tiempo atascándose o lo pasa mal al hablar, consultad con ellos.
+- **No diagnostica** y no cuenta atascos. Ninguna pantalla puntúa cómo habla vuestro hijo.
+- **No promete fluidez.** Nuestro objetivo es que tenga ganas de contar y no deje de hacerlo por miedo.
+- **No está probada todavía.** No hay estudios que muestren que Hola Ilo funciona. Cuando los hagamos, publicaremos los resultados, sean buenos o malos.
+
+### Hola Ilo ya está en el App Store, para iPhone y iPad
+
+Gratis y completa, sin anuncios ni compras. De momento, en España, con iOS 26 o posterior.
+
+**¿Tenéis Android?** La versión para Android llegará más adelante. Escribidnos y os avisaremos cuando salga, una sola vez, sin boletines.
+
+El botón de Android abre vuestro correo con el asunto ya escrito. Solo usaremos vuestra dirección para avisaros del lanzamiento, y la borraremos después. [Más detalles](https://holailo.com/privacidad.html#web).
+
+---
+
+Página: Preguntas frecuentes · https://holailo.com/preguntas.html
+
+## Todas las pegas, con su respuesta
+
+Lo que preguntan las familias, los logopedas y los colegios sobre Hola Ilo. Sin rodeos, y diciendo también lo que todavía no sabemos.
+
+### Lo básico
+
+Qué es, para quién y cuándo llega.
+
+#### ¿Qué es Hola Ilo?
+
+Hola Ilo es una app para iPhone y iPad con juegos de voz y conversación para niños. Es una aventura con mapas en la que hablar enciende el camino: se juega un rato al día, a solas con Ilo, una luciérnaga, o con un adulto al lado. Incluye una guía para que la familia acompañe.
+
+Es gratis, no tiene anuncios ni compras y funciona sin conexión. No es un tratamiento y no sustituye al logopeda.
+
+#### ¿Para quién es?
+
+Para niños, sobre todo de 6 a 9 años, y para sus familias. Cada niño habla a su manera: a unos se les atascan las palabras y prefieren callarse, otros hablan muy deprisa y les cuesta esperar su turno, y a otros les da vergüenza contar sus cosas delante de los demás. Hola Ilo no pone etiquetas: propone un rato de juego en el que nadie les examina.
+
+Sirve igual si vais a logopedia, para practicar en casa, que si no vais. Hay páginas aparte [para logopedas](https://holailo.com/logopedas.html) y [para colegios, asociaciones e instituciones](https://holailo.com/instituciones.html).
+
+#### ¿En qué se diferencia de otras apps para niños?
+
+En tres cosas que se pueden comprobar en la propia app:
+
+- **No puntúa cómo habla.** Las paradas se completan haciéndolas, nunca por hablar «bien».
+- **Termina sola.** Cumplido el tiempo que elige la familia, de 6 a 30 minutos al día, se cierra hasta mañana. Sin rachas, premios al azar ni notificaciones para el niño.
+- **No envía datos.** No tiene cuentas, servidores, anuncios ni analítica: todo se queda en el dispositivo.
+
+#### ¿Dónde se descarga?
+
+En el App Store, para iPhone y iPad: [Hola Ilo en el App Store](https://apps.apple.com/es/app/hola-ilo-juegos-para-hablar/id6845083878). Es gratis y está completa. De momento está disponible en España. La versión para Android llegará más adelante: si os apuntáis a la [lista de espera](https://holailo.com/#espera), os avisamos cuando salga, una sola vez.
+
+### Familias
+
+Lo que nos preguntaríamos nosotros antes de darle una app a un hijo.
+
+#### ¿Más pantalla? Ya pasa bastante tiempo con el móvil
+
+Es la pega más razonable, y la app está hecha alrededor de ella.
+
+- **El tiempo lo elegís vosotros:** 6, 10, 15, 20 o 30 minutos al día. Al cumplirse, Ilo acampa hasta mañana y no hay forma de seguir jugando.
+- **Lejos de la hora de dormir:** en la hora antes de acostarse, la aventura no se abre.
+- **Acaba fuera de la pantalla:** cada día termina con una misión para contarle algo a alguien de casa.
+- **La mitad es sin móvil:** los ratitos juntos, las cápsulas y las ideas para casa son para vosotros.
+
+#### ¿Y si se engancha?
+
+No usamos ninguno de los trucos que enganchan. No hay rachas de días seguidos, ni premios al azar, ni notificaciones para el niño, ni mascotas tristes si no juega, ni relojes a la vista. Lo ganado no se pierde por faltar un día. El recordatorio, si lo activáis, le llega al adulto.
+
+Y la app termina sola: cuando se cumple el tiempo que habéis elegido, Ilo acampa. Sin «una más».
+
+#### ¿No hará que se fije más en cómo habla?
+
+Ninguna pantalla puntúa cómo habla. Las paradas se completan haciéndolas, nunca por hablar «bien», y vale lo que diga y como lo diga. La luz de Ilo se enciende con cualquier voz.
+
+Además, Ilo también se atasca a veces y sigue con calma. Y si un juego no sale, la culpa nunca es del niño: Ilo lo enseña otra vez.
+
+#### ¿La app escucha o graba a mi hijo?
+
+El micrófono solo sirve para saber *si hay voz* y encender la luz de Ilo. No reconoce palabras, no analiza cómo habla y no identifica quién habla.
+
+No se guarda nada salvo que un adulto active el **cuaderno de voces**, que viene apagado. Si lo activáis, las grabaciones se quedan en el dispositivo, el niño lo sabe siempre (Ilo se lo dice y hay una señal visible) y tiene un botón «No guardes esto». [Política de privacidad](https://holailo.com/privacidad.html).
+
+#### ¿Sustituye al logopeda?
+
+No. Hola Ilo no es un tratamiento, no diagnostica y no decide nada. Si vais a logopedia, sirve para practicar en casa lo que os haya indicado y para llevarle un informe de una página. Si no vais, funciona entera como juego de conversación, e incluye señales para saber cuándo conviene consultar.
+
+#### ¿Está demostrado que funciona?
+
+No, y preferimos decirlo claro: todavía no hay estudios sobre Hola Ilo. Lo que sí hay es una base publicada para cada pieza de la app, con su nivel de evidencia y con lo que es solo hipótesis nuestra. Está todo en [La ciencia detrás de Hola Ilo](https://holailo.com/ciencia.html).
+
+Cuando hagamos estudios, publicaremos los resultados, sean buenos o malos.
+
+#### ¿Por qué es gratis? ¿Dónde está el truco?
+
+No hay truco. No hay anuncios, ni compras dentro de la app, ni venta de datos: no podríamos venderlos porque no los recibimos. Es un proyecto independiente y pequeño, con costes muy bajos.
+
+Más adelante puede haber contenido nuevo de pago. Todo lo que tenéis hoy seguirá siendo gratis.
+
+#### ¿Tiene que estar un adulto al lado?
+
+No hace falta. El niño puede jugar a solas con Ilo, que le explica todo con su voz. Al acabar, se lleva una misión para contarle algo a alguien de casa. Si preferís jugar juntos, se elige en «Ajustes» y el adulto tiene su propio papel en cada juego.
+
+#### ¿Y si un día no quiere hablar?
+
+Todo se puede hacer tocando. Un día callado no quita nada, y salir de un juego no tiene coste.
+
+#### ¿Hace falta saber leer?
+
+No. Ilo lo explica todo con su voz, y los botones son grandes y llevan dibujo.
+
+#### ¿Para qué edad es? ¿No será demasiado infantil?
+
+Los juegos están hechos sobre todo para niños de 6 a 9 años, aunque no hay límite. La estética es de aventura: mapas, exploradores, rangos, insignias y una película final con lo que eligió. No es una app de guardería.
+
+#### ¿Se acaba pronto?
+
+Está hecha para meses, no para una tarde: dos mapas con 16 paradas, 160 tarjetas para contar en cinco niveles (de una palabra a una conversación), entrenamientos de voz que vuelven cada día con palabras nuevas, visitas a los amigos y un cuaderno de explorador con rangos e insignias.
+
+#### ¿Qué pasa si falta varios días?
+
+Nada. No se cuentan días seguidos y lo ganado no se pierde. Para épocas de viajes, exámenes o cansancio hay una «semana ligera».
+
+#### ¿Funciona sin internet?
+
+Sí. Todo viene dentro de la app: no descarga nada ni envía nada a ningún sitio. Podéis comprobarlo usándola en modo avión.
+
+#### ¿En qué dispositivos funciona?
+
+En iPhone y iPad con iOS 26 o posterior. De momento está disponible en España. La versión para Android llegará más adelante.
+
+#### ¿Pueden usarla dos hermanos?
+
+Hoy la app guarda un solo perfil por dispositivo. Dos hermanos pueden jugar juntos en el modo «juntos», pero el camino y el diario son de uno.
+
+### Privacidad y seguridad
+
+Qué guarda, qué no y cómo comprobarlo.
+
+#### ¿Qué datos guarda y dónde?
+
+Todo se queda en el dispositivo: el apodo que elijáis, lo que se ha jugado, cómo dijo sentirse, vuestro registro semanal y, solo si lo activáis, grabaciones de voz. No hay cuentas ni servidores: nosotros no recibimos nada.
+
+#### ¿Hay anuncios, analítica o rastreadores?
+
+No, ni en la app ni en esta web. La app no lleva ningún código de terceros.
+
+#### ¿Las grabaciones se suben a iCloud?
+
+No. Se guardan fuera de la copia de iCloud y se borran solas a los 6 meses, salvo que elijáis 1 mes o conservarlas hasta que las borréis.
+
+#### ¿Analiza la voz con inteligencia artificial?
+
+No. La app no reconoce palabras, no cuenta atascos, no crea huellas de voz para saber quién habla y no deduce emociones a partir de la voz. Cuando pregunta «¿cómo te has sentido hablando hoy?», el niño elige una cara, o «no quiero decirlo».
+
+#### ¿Puede mi hijo comprar algo o salir de la app?
+
+No hay nada que comprar, ni anuncios, ni enlaces. Los ajustes, el diario y todo lo demás están en la zona de adultos, detrás de un código o de Face ID.
+
+#### ¿Cómo lo borro todo?
+
+En «Ajustes» podéis borrar una grabación, todas las grabaciones o todos los datos. Como nada sale del dispositivo, al borrarlo allí deja de existir.
+
+#### ¿Cómo compruebo que todo esto es verdad?
+
+De tres maneras. Usadla en modo avión: funciona igual, porque no envía nada. Abrid «Garantías y controles» en la zona de adultos: enseña cada protección con el estado que tiene en ese momento. Y mirad en los ajustes del sistema qué permisos tiene la app: podéis quitarlos cuando queráis.
+
+### Logopedas y otros profesionales
+
+Las pegas habituales de quien trabaja con el habla infantil.
+
+#### ¿Interfiere con mi plan de intervención?
+
+No decide nada por su cuenta. Viene preparada para funcionar sin configurar, y en «Plan de práctica» podéis ajustar el nivel de las tarjetas, las palabras de casa y qué juegos de voz están activos. Lo que apaguéis desaparece del camino sin dejar huecos.
+
+#### ¿Enseña técnicas de habla sin supervisión?
+
+La Montaña del Eco tiene tres juegos de voz que son versiones en juego de técnicas conocidas: decir palabras a trocitos, empezar la voz suave y decir una frase despacio y a coro. La app no mide ni corrige cómo suenan: solo sabe si hay voz.
+
+Vienen activados para que la app funcione sin que nadie configure nada. Si trabajáis de otra manera, se apagan con un interruptor y la aventura sigue entera. Su base y sus límites están en [La ciencia](https://holailo.com/ciencia.html#p-montana): se estudiaron dentro de programas dirigidos por logopedas, y que sirvan fuera de ellos es una hipótesis.
+
+#### ¿Cuenta disfluencias o mide la gravedad?
+
+No. No hay recuentos, ni índices, ni escalas automáticas, ni interpretación de las grabaciones. La valoración de la fluidez es vuestra.
+
+#### ¿Premia la fluidez?
+
+No. Se celebra contar, participar y atreverse; nunca se felicita por hablar «sin atascos». El personaje también tiene disfluencias, suaves y sin tensión, y sigue hablando con calma.
+
+#### ¿Qué me llega a consulta?
+
+Lo que la familia decida traer: un informe de una página con la práctica, su registro semanal y el diario, sin interpretaciones automáticas, y las grabaciones que ellos elijan, una a una. [Ver el informe](https://holailo.com/logopedas.html#informe).
+
+#### ¿Quién ha revisado el contenido?
+
+Cada decisión de diseño tiene su fuente publicada en [La ciencia](https://holailo.com/ciencia.html). Todavía no hay un logopeda asesor contratado: lo estamos buscando, y hasta entonces no diremos «revisada por logopedas». Si queréis revisarla con ojo crítico, [escribidnos](https://holailo.com/logopedas.html).
+
+#### ¿Cómo sé qué tiene activado una familia?
+
+En la zona de adultos, «Garantías y controles» enseña cada protección y cada ajuste con su estado: tiempo al día, si juega solo o acompañado, cuaderno de voces, juegos de voz activados y actividades que piden vuestra pauta. La familia puede enviaros esa ficha como texto. No lleva el nombre del niño ni nada de lo que ha jugado.
+
+#### ¿Puedo probarla sin datos de una familia?
+
+Sí. La «aventura de muestra» enseña la app desde el primer día en vuestro propio dispositivo sin guardar nada, y hay un informe de ejemplo con datos inventados.
+
+#### ¿Y si un niño lo pasa mal al hablar?
+
+La app no está hecha para eso sola. Incluye señales de alarma para la familia y la indicación de consultar con su logopeda y su pediatra. Nada en el juego obliga a usar la voz.
+
+#### ¿Tiene coste, licencias o comisiones?
+
+No. Es gratis y completa para todo el mundo, y no pagamos ni cobramos por recomendarla.
+
+### Colegios, asociaciones e instituciones
+
+Datos, requisitos, marco y evaluación.
+
+#### ¿Se puede usar en un centro educativo?
+
+Está pensada para casa, con un niño y su familia. En un centro encaja en sesiones individuales, por ejemplo de Audición y Lenguaje, y como recurso que recomendar a las familias. Hoy guarda un solo perfil por dispositivo, así que no sirve para un grupo que comparte tableta.
+
+#### ¿Hay que firmar un contrato de protección de datos?
+
+Con nosotros, no: Hola Ilo no recibe ningún dato, así que no somos encargados de tratar nada. Lo que quede en un dispositivo del centro (apodo, registro de juego y, si se activan, grabaciones) está bajo la responsabilidad del centro. En dispositivos compartidos recomendamos dejar apagado el cuaderno de voces y consultarlo con vuestro delegado de protección de datos.
+
+#### ¿Es un producto sanitario?
+
+No se presenta como tal. Su finalidad es de juego y conversación en familia: no diagnostica, no trata, no mide el habla y no recomienda cambios de tratamiento.
+
+#### ¿Qué hace falta para usarla?
+
+Un iPhone o un iPad con iOS 26 o posterior. No necesita red, cuentas ni instalación de servidores, y no tiene coste ni licencias.
+
+#### ¿Podemos evaluarla o hacer un piloto?
+
+Sí, y nos interesa. Preferimos evaluaciones independientes, con el diseño y el comité de ética que corresponda, y nos comprometemos a publicar los resultados, sean buenos o malos.
+
+#### ¿Qué pasa con la accesibilidad?
+
+Funciona sin leer, todo se puede hacer tocando y hay un modo de bajo estímulo. La zona de adultos está etiquetada para VoiceOver. Cada versión pasa una auditoría automática de accesibilidad en más de 50 pantallas y tres tamaños de dispositivo.
+
+#### ¿En qué idioma está?
+
+En español, con la voz de Ilo en castellano. De momento está disponible en España.
+
+**¿Falta vuestra pregunta?** Escribidnos a [hola@holailo.com](mailto:hola@holailo.com). Si es una buena pega, la añadiremos aquí con su respuesta.
+
+---
+
+Página: Para logopedas · https://holailo.com/logopedas.html
+
+## La práctica entre sesiones, con un informe que se lee en un minuto
+
+Hola Ilo es un cuaderno de práctica para casa que sigue vuestro plan. No decide nada por su cuenta, no mide ni valora el habla y no necesita cuentas ni servidores.
+
+### Vosotros marcáis el plan. La familia practica. Hola Ilo lo recoge.
+
+Muchas veces no sabéis qué pasa entre una consulta y la siguiente. Hola Ilo da al niño un rato de práctica cada día, dentro de una aventura con mapa, a solas con Ilo o con un adulto al lado, y os devuelve un informe de una página. Si la familia quiere, también fragmentos de voz que ella elige.
+
+#### Complemento, nunca sustituto
+
+Hola Ilo no es un tratamiento ni aplica ningún programa. Apoya el vuestro con práctica, registro y, en el modo «juntos», recordatorios de elogio para el adulto.
+
+#### La máquina no juzga
+
+La app no reconoce palabras, no cuenta atascos y no analiza las grabaciones. La luz de Ilo solo refleja que hay voz. Los comentarios sobre técnica los hace el adulto, en el modo «juntos», con la frecuencia que pautéis.
+
+#### Nada cambia sin vosotros
+
+La app nunca sube ni baja niveles a partir de la voz, ni da contingencias automáticas. La taquifemia queda fuera de su alcance.
+
+### No tenéis que configurar nada. Si queréis, se ajusta en 3 minutos
+
+La app funciona entera tal como viene: no os pide trabajo ni os sustituye. Si queréis ajustarla a vuestro plan, los padres abren «Plan de práctica» en la zona de padres y os pasan el móvil. No hace falta cuenta, ni vuestra ni suya.
+
+La pantalla está tras la misma barrera que usan los padres. Al activar una actividad sensible aparece un aviso con confirmación, y el informe anota cada cambio, quién lo hizo y cuándo.
+
+1. **Actividades.** Vienen activados las palabras saltarinas y estiradas (tartamudeo voluntario, siempre como invitación), el ensayo de «A veces me atasco» y los tres entrenamientos de la montaña: habla silabeada, inicio suave y habla a coro a ritmo lento. Cualquiera se apaga con un interruptor si no encaja en vuestro plan, y la aventura sigue sin él. El juego del títere que se burla viene apagado.
+2. **«Cuéntame, Ilo».** Nivel de partida (palabra, frase corta, frase larga, narración o conversación por turnos) y hasta 30 palabras de práctica propias.
+3. **Misiones.** Nivel máximo: en casa, con gente conocida, con gente nueva o de valentía.
+4. **Ritmo.** Tardes con Ilo por semana y tiempo al día: 6, 10, 15, 20 o 30 minutos.
+5. **Escala de 0 a 10.** Solo si la pautáis y la calibráis antes con los padres. La app no calcula medias ni tendencias con ella.
+6. **El adulto.** En el modo «juntos»: recordatorios de elogio y con qué frecuencia comenta la técnica, si lo hace.
+
+### Lo que pasa entre sesiones, sin interpretaciones
+
+Los padres lo generan en el dispositivo, en PDF y CSV, y os lo envían o lo traen impreso cada 2 a 4 semanas.
+
+- **Práctica por semana**: Ratos con Ilo, ratitos juntos y misiones, contados por turnos cerrados por una persona.
+- **Registro de los padres**: Ganas de hablar, evitación, participación, confianza y preocupación; caras del niño frente a la percepción del adulto.
+- **Valores en bruto**: Si la pautáis, la escala diaria de 0 a 10 con fecha, para que la interpretéis vosotros.
+- **Diario y plan**: Notas de contexto tal cual, el plan vigente con fechas de activación y un hueco para vuestra calibración.
+
+Informe para consulta Semanas 5 a 8 · ejemplo
+
+Ratos con Ilo **13**
+
+Ratitos juntos **11**
+
+Misiones marcadas por el niño **7**
+
+Ganas de hablar (1-5), por semana **3 · 3 · 4 · 4**
+
+Confianza de los padres (0-10) **5 · 6 · 6 · 7**
+
+Diario **2 notas**
+
+Valoraciones de los padres. No es una medida clínica ni un diagnóstico.
+
+### Qué os puede llegar de la voz, y qué no hace la app
+
+Por defecto el niño juega a solas con Ilo: entra en el mapa, Ilo le pregunta con tarjetas y, al acabar el día, le da una misión para contarle algo a alguien de casa. El modo «juntos, con un adulto al lado» sigue disponible en «Ajustes». Si la familia activa el cuaderno de voces, la app guarda en el dispositivo la voz del niño cuando cuenta algo.
+
+#### Fragmentos que la familia elige
+
+Los padres escuchan las grabaciones en el diario de evolución y os comparten las que quieran, una a una, con la hoja de compartir del sistema. No hay envío automático ni portal: os llega un archivo de audio.
+
+#### Grabación de referencia mensual
+
+Una vez al mes, Ilo hace siempre la misma pregunta: «¿cómo ha ido tu día?». Es una muestra en casa, a solas y sin protocolo clínico. Que sirva para apreciar la evolución es una hipótesis que queremos revisar con vosotros.
+
+#### Participación
+
+Por cada día: minutos hablando, cómo dijo sentirse el niño y qué hizo. Son datos de participación, no de fluidez.
+
+- **La app no mide ni valora**: No analiza la voz, no cuenta atascos, no pone notas, no transcribe y no reconoce palabras. La valoración de la fluidez es vuestra.
+- **Guía de escucha para los padres**: Al abrir el diario se les pide fijarse en si cuenta más, con más ganas y con frases más largas, no en contar atascos. Se les recuerda que la disfemia sube y baja de un día a otro.
+- **Voluntario y con el niño informado**: Lo activa un adulto con consentimiento expreso y se puede apagar. Ilo avisa al niño al empezar, hay una señal visible mientras se guarda y un botón «No guardes esto».
+- **Dos hipótesis, no dos promesas**: Que hablar a solas con Ilo quite presión y se traslade a hablar con personas, y que la grabación mensual ayude a apreciar la evolución, están sin validar. [Lo contamos aquí.](https://holailo.com/ciencia.html#p-solo)
+
+### Lo que nos preguntaríais en consulta
+
+Una app hecha fuera de la profesión merece desconfianza. Estas son las pegas más habituales, con respuestas que podéis comprobar en la aventura de muestra.
+
+[Todas las preguntas](https://holailo.com/preguntas.html#profesionales)
+
+#### ¿Interfiere con mi plan de intervención?
+
+No decide nada por su cuenta. Viene preparada para funcionar sin configurar, y en «Plan de práctica» podéis ajustar el nivel de las tarjetas, las palabras de casa y qué juegos de voz están activos. Lo que apaguéis desaparece del camino sin dejar huecos.
+
+#### ¿Enseña técnicas de habla sin supervisión?
+
+La Montaña del Eco tiene tres juegos de voz que son versiones en juego de técnicas conocidas: decir palabras a trocitos, empezar la voz suave y decir una frase despacio y a coro. La app no mide ni corrige cómo suenan: solo sabe si hay voz.
+
+Vienen activados para que la app funcione sin que nadie configure nada. Si trabajáis de otra manera, se apagan con un interruptor y la aventura sigue entera. Su base y sus límites están en [La ciencia](https://holailo.com/ciencia.html#p-montana): se estudiaron dentro de programas dirigidos por logopedas, y que sirvan fuera de ellos es una hipótesis.
+
+#### ¿Cuenta disfluencias o mide la gravedad?
+
+No. No hay recuentos, ni índices, ni escalas automáticas, ni interpretación de las grabaciones. La valoración de la fluidez es vuestra.
+
+#### ¿Premia la fluidez?
+
+No. Se celebra contar, participar y atreverse; nunca se felicita por hablar «sin atascos». El personaje también tiene disfluencias, suaves y sin tensión, y sigue hablando con calma.
+
+#### ¿Qué me llega a consulta?
+
+Lo que la familia decida traer: un informe de una página con la práctica, su registro semanal y el diario, sin interpretaciones automáticas, y las grabaciones que ellos elijan, una a una. [Ver el informe](https://holailo.com/logopedas.html#informe).
+
+#### ¿Quién ha revisado el contenido?
+
+Cada decisión de diseño tiene su fuente publicada en [La ciencia](https://holailo.com/ciencia.html). Todavía no hay un logopeda asesor contratado: lo estamos buscando, y hasta entonces no diremos «revisada por logopedas». Si queréis revisarla con ojo crítico, [escribidnos](https://holailo.com/logopedas.html).
+
+#### ¿Puedo probarla sin datos de una familia?
+
+Sí. La «aventura de muestra» enseña la app desde el primer día en vuestro propio dispositivo sin guardar nada, y hay un informe de ejemplo con datos inventados.
+
+#### ¿Y si un niño lo pasa mal al hablar?
+
+La app no está hecha para eso sola. Incluye señales de alarma para la familia y la indicación de consultar con su logopeda y su pediatra. Nada en el juego obliga a usar la voz.
+
+#### ¿Tiene coste, licencias o comisiones?
+
+No. Es gratis y completa para todo el mundo, y no pagamos ni cobramos por recomendarla.
+
+### Aventura de muestra, y gratis para todos
+
+- **Aventura de muestra**: En vuestro propio dispositivo: la aventura desde el primer día, sin guardar datos, y un informe de ejemplo para enseñar en consulta.
+- **Gratis y completa**: Toda la app, con el plan de práctica y el informe, sin compras ni suscripciones. No hace falta pedir ninguna licencia.
+- **Sin comisiones**: No pagamos por recomendar la app ni hay acuerdos comerciales con profesionales.
+- **Para todas las familias**: Ninguna familia se queda fuera por no poder pagar. Si más adelante hay contenido nuevo de pago, lo de hoy seguirá siendo gratis.
+
+Buscamos logopedas con experiencia en fluidez para revisar el contenido y probar Hola Ilo con familias en la beta, con acuerdo escrito y sin comisiones.
+
+### Hola Ilo en una página
+
+Para tenerla a mano o dársela a una familia. Usad «Imprimir» en vuestro navegador (Ctrl + P o Cmd + P): solo sale esta ficha, en un A4.
+
+### Hola Ilo · Ficha para logopedas
+
+Práctica en casa para niños de 6 a 9 años con disfemia (tartamudez), dentro de vuestro plan.
+
+#### Qué es
+
+App para iPhone y iPad con juegos de conversación y una guía para la familia. Se usa junto a la logopedia. No es un tratamiento, no diagnostica, no mide ni valora el habla y no cuenta atascos.
+
+#### La aventura (el tiempo lo elige la familia)
+
+A solas con Ilo o con un adulto al lado, según se elija en «Ajustes». De 6 a 30 minutos al día, nunca en la hora antes de dormir. Un mapa con paradas: primero «Cuéntame, Ilo», con vuestro nivel y vuestras palabras; después, juegos de voz, de manos y con personajes. Al cumplirse el tiempo, «¿cómo te has sentido hablando hoy?» y una misión para contarle algo a alguien de casa.
+
+#### Actividades de la versión 1.0
+
+- «Cuéntame, Ilo»: de palabra a conversación por turnos, sin criterio de fluidez para avanzar.
+- «Ilo también se atasca»: elegir cómo escuchar; tartamudeo voluntario y juego del títere, solo si los activáis.
+
+#### Para la familia
+
+Ratito juntos (5 minutos, 3-5 veces por semana), una cápsula semanal de una acción con ensayo, guía de qué decir y qué no, señales de alarma y tarjetas para abuelos y colegio.
+
+#### Plan de práctica (opcional, 3 minutos)
+
+La app funciona sin configurarla. Si queréis: actividades, nivel, hasta 30 palabras propias, nivel de misiones, frecuencia y duración, escala de 0 a 10 sí o no, y recordatorios de elogio para el adulto en el modo «juntos». Sin cuentas: en el móvil de la familia.
+
+#### Informe de una página
+
+PDF y CSV generados en el dispositivo: práctica por semana, registro de impacto, confianza y preocupación de los padres, valores en bruto de la escala, diario de contexto y plan con fechas. Aparte, si la familia activa el cuaderno de voces, os puede compartir grabaciones sueltas y la de referencia mensual.
+
+#### Privacidad
+
+Todo se queda en el dispositivo. Sin cuentas, servidores, publicidad ni analítica. La voz solo se guarda si un adulto lo activa, en el dispositivo y con plazo de borrado. La app no la analiza ni reconoce palabras.
+
+#### Precio
+
+Gratis y completa: la aventura, las tarjetas de «Cuéntame, Ilo», guía, cápsulas, ratitos, kits, plan de práctica e informe. Sin compras ni suscripciones.
+
+Base científica, nivel de evidencia de cada parte y lo que no sabemos: holailo.com/ciencia.html · Contacto: hola@holailo.com · Las decisiones sobre el tratamiento corresponden al logopeda y al pediatra.
+
+---
+
+Página: Para colegios, asociaciones e instituciones · https://holailo.com/instituciones.html
+
+## Un dosier para decidir con criterio
+
+Qué es Hola Ilo y qué no es, qué datos trata (ninguno fuera del dispositivo), en qué se basa y qué falta por demostrar. Para equipos de orientación, maestros de Audición y Lenguaje, asociaciones de familias, servicios de logopedia y administraciones.
+
+Preparado para imprimir o guardar en PDF desde el navegador. Última revisión: 8 de diciembre de 2026.
+
+### Hola Ilo, en una ficha
+
+- **Qué es**: Una app de juegos de voz y conversación para hacer en casa, dentro de una aventura con mapa, y una guía para que la familia acompañe.
+- **Para quién**: Niños de 6 a 9 años, sobre todo, y sus familias. Se use o no junto a la logopedia.
+- **Qué no es**: No es un tratamiento, ni una herramienta de diagnóstico, ni un instrumento de medida. No sustituye a ningún profesional.
+- **Coste**: 0 €. Sin compras, sin suscripciones y sin licencias por centro.
+- **Datos personales**: Ninguno sale del dispositivo. No hay cuentas, servidores, analítica ni publicidad.
+- **Requisitos**: iPhone o iPad con iOS 26 o posterior. Funciona sin conexión.
+- **Idioma**: Español, con la voz del personaje en castellano.
+- **Estado**: Publicada en el App Store desde diciembre de 2026, de momento en España. Todavía no hay estudios de eficacia sobre la app.
+- **Contacto**: [hola@holailo.com](mailto:hola@holailo.com)
+
+### Para qué os puede servir, y para qué no
+
+Hola Ilo está pensada para casa, con un niño y su familia. Esto es lo que puede aportar a cada tipo de organización, y sus límites.
+
+#### Centros educativos
+
+Para equipos de orientación y maestros de Audición y Lenguaje.
+
+- Un recurso gratuito que recomendar a las familias
+- Sesiones individuales en el centro, con el modo «juntos»
+- Una carta para el colegio, con pautas para el aula, dentro de la app
+
+**Sus límites:** no es para el grupo de clase, guarda un solo perfil por dispositivo y no evalúa a nadie.
+
+#### Asociaciones de familias
+
+Para compartirla con vuestros socios sin conflicto de interés.
+
+- Gratis y completa: no hay nada que vender
+- Lenguaje cuidado: sin etiquetas, sin «curas» y sin premiar la fluidez
+- Guía para casa, abuelos y colegio, con las mismas pautas para todos
+
+**Sus límites:** no sustituye el apoyo entre familias ni la atención profesional.
+
+#### Logopedia, atención temprana y pediatría
+
+Un complemento para la práctica en casa, que no decide nada.
+
+- Plan de práctica opcional, ajustable por el profesional
+- Informe de una página, sin interpretaciones automáticas
+- Señales para la familia de cuándo conviene consultar
+
+**Sus límites:** no mide, no diagnostica y no recomienda cambios de tratamiento. [Página para logopedas](https://holailo.com/logopedas.html).
+
+#### Administraciones y fundaciones
+
+Un proyecto pequeño que se puede auditar entero.
+
+- Sin coste y sin datos: no hay contratos que gestionar
+- Base documental publicada, con sus límites
+- Abiertos a pilotos y a evaluación independiente
+
+**Sus límites:** todavía no hay evidencia propia de eficacia. Lo decimos en cada página.
+
+### No hay nada que enviar, así que no enviamos nada
+
+La app no tiene cuentas ni servidores. Todo lo que guarda se queda en el dispositivo en el que se juega.
+
+**Qué guarda la app, dónde y durante cuánto tiempo**
+
+| Dato | Dónde está | Quién lo ve | Cuánto dura |
+| --- | --- | --- | --- |
+| Apodo del niño | En el dispositivo | Quien use el dispositivo | Hasta que se borre |
+| Lo jugado y cómo dijo sentirse | En el dispositivo | Los adultos, tras un código o Face ID | Hasta que se borre |
+| Registro semanal de la familia | En el dispositivo | Los adultos | Hasta que se borre |
+| Grabaciones de voz | En el dispositivo, fuera de la copia de iCloud. **Apagadas por defecto.** | Los adultos. El niño sabe siempre que se guarda | 6 meses, salvo que se elija 1 mes o conservarlas |
+| Informe de una página | Se genera en el dispositivo | Quien la familia decida, al compartirlo | Lo decide la familia |
+| Analítica, publicidad, identificadores | No existen | Nadie | No aplica |
+
+- **El micrófono solo detecta que hay voz**: No reconoce palabras, no crea huellas de voz para identificar a nadie y no deduce emociones a partir de la voz, algo que el Reglamento europeo de inteligencia artificial prohíbe en los centros educativos.
+- **Sin código de terceros**: La app no incluye bibliotecas de analítica, publicidad ni transcripción. Funciona entera en modo avión.
+- **Consentimiento de un adulto para guardar la voz**: El cuaderno de voces se activa en la zona de adultos. El niño lo ve y tiene un botón «No guardes esto».
+- **La ficha de garantías, desde la propia app**: En la zona de adultos, «Garantías y controles» enseña cada protección con el estado que tiene en ese momento. La familia puede enviaros esa ficha: no lleva el nombre del niño ni nada de lo que ha jugado.
+- **Si la usáis en dispositivos del centro**: Lo que quede en ellos está bajo la responsabilidad del centro. Recomendamos dejar apagado el cuaderno de voces en dispositivos compartidos y consultarlo con vuestro delegado de protección de datos.
+
+[Política de privacidad completa](https://holailo.com/privacidad.html)
+
+### Lo que hace y lo que no hace
+
+Hola Ilo se presenta como una herramienta de juego y de apoyo a la comunicación en familia. No declara ninguna finalidad médica.
+
+#### Lo que hace
+
+- Propone un rato de juego al día, de la duración que elige la familia, y termina solo.
+- Da motivos para hablar: tarjetas, personajes, misiones para casa.
+- Ofrece tres juegos de voz, que un adulto puede apagar.
+- Guía a la familia: qué decir, qué no, y cuándo consultar.
+- Recoge lo que pasa, sin interpretarlo, en un informe de una página.
+
+#### Lo que no hace
+
+- No diagnostica, no trata y no mide el habla.
+- No calcula índices ni recomienda cambios de tratamiento.
+- No valora ni puntúa cómo habla el niño, ni le felicita por hablar «bien».
+- No usa rachas, premios al azar ni notificaciones dirigidas al niño.
+- No promete resultados: no usamos testimonios ni cifras de eficacia.
+
+**Marco regulatorio.** Que una app sea o no producto sanitario depende de la finalidad que declara quien la hace. La de Hola Ilo es de juego y conversación en familia, y revisamos cada texto contra esa frase.
+
+### Pensada para niños que no leen, que se cansan o que un día no quieren hablar
+
+- **Sin leer**: Todo lo explica la voz del personaje. Botones grandes, con dibujo.
+- **Todo se puede hacer tocando**: Ningún juego obliga a usar la voz. Un día callado no quita nada.
+- **Bajo estímulo**: Un ajuste quita partículas y movimiento de fondo. Respeta «reducir movimiento» del sistema.
+- **Tiempo acotado**: De 6 a 30 minutos al día. Al cumplirse, la aventura se cierra hasta mañana.
+- **Lejos del sueño**: En la hora anterior a acostarse, la aventura no se abre.
+- **Auditada en cada versión**: Auditoría automática de accesibilidad en más de 50 pantallas y tres tamaños de dispositivo. Zona de adultos etiquetada para VoiceOver.
+
+### Qué sabemos, qué suponemos y qué falta
+
+Cada parte de la app tiene una ficha pública: qué hace, en qué estudios se basa, con qué nivel de evidencia y qué es solo una hipótesis. Son 62 referencias, y un apartado entero de «lo que no sabemos todavía».
+
+- **Lo que tiene base**: Sesiones cortas y repartidas, práctica variada, el papel de la familia y evitar las mecánicas de enganche.
+- **Lo que es hipótesis**: Que los juegos de voz sirvan fuera de un programa dirigido por un logopeda, y que hablar a solas con un personaje quite presión.
+- **Lo que falta**: Estudios sobre la propia app. Cuando los haya, publicaremos los resultados, sean buenos o malos.
+
+### Dónde estamos, sin maquillaje
+
+- Hecho **La app para iPhone y iPad, publicada en el App Store.** Dos mapas con 16 paradas, zona de adultos, plan de práctica e informe.
+- Hecho **La base documental, publicada.** Con referencias, niveles de evidencia y límites.
+- Hecho **Pruebas automáticas** de funcionamiento y de accesibilidad en tres tamaños de dispositivo.
+- Previsto **Revisión del contenido por logopedas asesores.** Los estamos buscando. Hasta entonces no diremos «revisada por logopedas».
+- Previsto **Prueba con familias,** con hoja informativa y consentimiento.
+- Previsto **Versión para Android,** más adelante.
+- Todavía no **Estudios de eficacia.** No los hay. Nos interesa que los haga alguien independiente.
+
+### Lo que suele preguntar una institución
+
+Si falta la vuestra, escribidnos: la respuesta acabará en esta página.
+
+[Todas las preguntas](https://holailo.com/preguntas.html)
+
+#### ¿Se puede usar en un centro educativo?
+
+Está pensada para casa, con un niño y su familia. En un centro encaja en sesiones individuales, por ejemplo de Audición y Lenguaje, y como recurso que recomendar a las familias. Hoy guarda un solo perfil por dispositivo, así que no sirve para un grupo que comparte tableta.
+
+#### ¿Hay que firmar un contrato de protección de datos?
+
+Con nosotros, no: Hola Ilo no recibe ningún dato, así que no somos encargados de tratar nada. Lo que quede en un dispositivo del centro (apodo, registro de juego y, si se activan, grabaciones) está bajo la responsabilidad del centro. En dispositivos compartidos recomendamos dejar apagado el cuaderno de voces y consultarlo con vuestro delegado de protección de datos.
+
+#### ¿Es un producto sanitario?
+
+No se presenta como tal. Su finalidad es de juego y conversación en familia: no diagnostica, no trata, no mide el habla y no recomienda cambios de tratamiento.
+
+#### ¿Qué hace falta para usarla?
+
+Un iPhone o un iPad con iOS 26 o posterior. No necesita red, cuentas ni instalación de servidores, y no tiene coste ni licencias.
+
+#### ¿Podemos evaluarla o hacer un piloto?
+
+Sí, y nos interesa. Preferimos evaluaciones independientes, con el diseño y el comité de ética que corresponda, y nos comprometemos a publicar los resultados, sean buenos o malos.
+
+#### ¿Qué pasa con la accesibilidad?
+
+Funciona sin leer, todo se puede hacer tocando y hay un modo de bajo estímulo. La zona de adultos está etiquetada para VoiceOver. Cada versión pasa una auditoría automática de accesibilidad en más de 50 pantallas y tres tamaños de dispositivo.
+
+#### ¿En qué idioma está?
+
+En español, con la voz de Ilo en castellano. De momento está disponible en España.
+
+### ¿Queréis revisarla, probarla o plantear un piloto?
+
+Os enseñamos la app por dentro, respondemos a lo técnico y a lo de privacidad, y escuchamos las pegas. Preferimos una crítica a tiempo que un aplauso.
+
+---
+
+Página: La ciencia detrás de Hola Ilo · https://holailo.com/ciencia.html
+
+## La ciencia detrás de Hola Ilo
+
+Hola Ilo está diseñada a partir de la evidencia científica sobre disfemia, TDAH y aprendizaje infantil. Aquí contamos en qué se basa cada parte, con qué solidez, qué es una inferencia nuestra y qué no sabemos todavía.
+
+Última revisión: 7 de diciembre de 2026
+
+### En esta página
+
+1. Cómo trabajamos
+2. Cómo leer los niveles
+3. Lo que sabemos con razonable certeza
+4. Cada parte de la app, una por una
+5. Lo que no sabemos todavía
+6. Cómo lo vamos a comprobar
+7. Referencias
+
+### Cómo trabajamos
+
+Antes de dibujar a Ilo, revisamos la investigación disponible en once dossieres: qué es la disfemia (tartamudez) y cómo evoluciona, qué se sabe de la práctica en edad escolar, el TDAH, la psicología del niño y de la familia, el juego y la motivación, la tecnología de voz y la privacidad. Cada referencia se comprobó contra su resumen publicado.
+
+- **Trazabilidad.** Cada regla, actividad y texto de la app remite a su fuente en una matriz interna: requisito, fuente, nivel de evidencia y dónde se aplica.
+- **Lo que no tiene evidencia se dice.** Si una decisión es una inferencia razonable o una elección de diseño sin estudios, la llamamos así. Nunca la presentamos como probada.
+- **Revisión experta.** Antes de la beta, un logopeda asesor revisará por escrito el contenido (tarjetas, guiones y cápsulas) y adultos que tartamudean revisarán a Ilo.
+- **Evidencia viva.** Revisamos los dossieres una vez al año y cuando aparece un estudio relevante. Si algo cambia, cambia la app y cambia esta página.
+
+Seguimos la práctica basada en la evidencia, que integra la mejor investigación disponible, la experiencia clínica y los valores de cada familia [1, 2].
+
+### Cómo leer los niveles
+
+Alta
+
+Varios estudios sólidos y coherentes, o metaanálisis.
+
+Moderada
+
+Estudios buenos pero escasos, o con limitaciones importantes.
+
+Baja
+
+Muestras pequeñas, un solo estudio o datos indirectos.
+
+Guías
+
+Consenso de guías clínicas y de asociaciones, sin estudios que comparen alternativas.
+
+Inferencia
+
+Una deducción nuestra a partir de lo anterior. Razonable, pero no es un dato.
+
+Hipótesis
+
+Una elección de diseño que todavía hay que probar con niños, familias y logopedas.
+
+Un nivel alto describe la solidez de un hallazgo general, no que Hola Ilo funcione: eso no está demostrado, y lo explicamos más abajo.
+
+### Lo que sabemos con razonable certeza
+
+**Hechos de base, su nivel de evidencia y la decisión que tomamos en la app**
+
+| Lo que dice la investigación | Nivel | Qué hacemos en Hola Ilo |
+| --- | --- | --- |
+| La disfemia es un trastorno del neurodesarrollo con una base genética fuerte. Los padres no la causan. [3, 4, 5] | Alta | Lo primero que leéis en la app es «No lo habéis causado vosotros». |
+| Varía mucho de un día a otro y de una situación a otra. [6, 7] | Moderada | Nunca mostramos «el dato de hoy». Se miran semanas, no días. |
+| Para los 6 a 12 años no hay ningún tratamiento con evidencia sólida; solo estudios preliminares. [8, 9] | Alta | Hola Ilo acompaña lo que pauta el logopeda y no promete resultados. |
+| A medio plazo pesa más el impacto (miedo a hablar, evitación) que la frecuencia de los atascos. [10, 11] | Moderada | Se celebra la comunicación. El registro pregunta por las ganas de hablar y por lo que evita. |
+| A esta edad el niño ya sabe que tartamudea, y la actitud negativa hacia su propia habla tiende a crecer con los años. [12] | Alta | Ilo también se atasca a veces, y no pasa nada. |
+| Las recompensas tangibles y esperadas reducen la motivación propia; el comentario sincero e informativo la mejora. [13, 14] | Alta | Recompensas simbólicas, sin premios, rachas ni sorpresas por jugar más. |
+| Lo que se entrena en una pantalla no se traslada solo a la vida real. [15, 16] | Alta | Misiones para la vida real y ratitos juntos sin pantalla. |
+| El reconocimiento de voz se equivoca más con niños y con habla con atascos. [17, 18] | Moderada | La versión 1.0 no reconoce palabras ni cuenta atascos. |
+| En familias de niños con TDAH, el entrenamiento de padres mejora la crianza, y pesan más las técnicas concretas que la teoría. [19, 20] | Alta Moderada | Cápsulas de una sola acción, con un ensayo para practicarla. |
+
+### Cada parte de la app, una por una
+
+#### Un rato al día, que termina solo
+
+Baja Guías Hipótesis
+
+- **Qué hace**: El tiempo de cada día lo eligen los adultos: 6, 10, 15, 20 o 30 minutos (10 si no lo cambian). Al cumplirse, la app espera a que acabe el juego en curso e Ilo acampa hasta mañana. Sin reloj a la vista, sin «una más» y sin avisos de «quedan dos minutos».
+- **En qué se basa**: Los manuales de los programas con datos proponen práctica diaria y breve guiada por un adulto [21]. Las transiciones son más fáciles con una rutina y un final natural, y los avisos de tiempo empeoraron las rabietas en niños pequeños [22].
+- **Qué no sabemos**: Qué dosis es la mejor a los 6-9 años: no hay estudios que comparen dosis ni ninguna fuente que fije una duración. Por eso la elige cada familia. Que un rato corto y diario, con un final fijo, sostenga la práctica es una hipótesis que comprobaremos.
+
+#### La aventura: un mapa con paradas
+
+Hipótesis
+
+- **Qué hace**: Un mapa del bosque tapado por la niebla. Cada parada es un juego corto: contarle algo a Ilo o a un personaje, apartar la niebla con cualquier sonido, tocar las luciérnagas doradas y dejar dormir a las polillas, o repetir un camino de nenúfares. Una parada se completa haciéndola, nunca por hablar «bien», y todas se pueden hacer tocando. El niño elige tesoros para su guarida y, al acabar el mundo, ve la película de su aventura.
+- **En qué se basa**: En las mismas reglas que el resto de la app: nadie juzga el habla, ningún fallo es del niño y los premios se eligen, nunca salen al azar [13, 14]. El mapa es una idea nuestra para que el niño tenga ganas de volver; no viene de ningún estudio.
+- **Hipótesis por probar**: Que el mapa anime a volver sin enganchar, que contarle cosas a un personaje quite exigencia, y que al niño le guste verse y oírse en su película. No está comprobado, y no hay estudios que muestren que oírse grabado ayude. Los juegos de atención y de memoria son solo juegos: el entrenamiento de estas funciones en una pantalla no ha demostrado trasladarse a la vida diaria [15, 16], y no esperamos que estos lo hagan. Es un piloto: lo decidirán el uso real y la revisión del logopeda asesor.
+
+#### La Montaña del Eco: entrenar la voz jugando
+
+Moderada Baja Hipótesis
+
+- **Qué hace**: El segundo mapa tiene tres juegos de voz. En el tren de la mina, Ilo dice una palabra a trocitos y el niño toca un vagón por sílaba mientras la dice. En el faro, dice palabras que empiezan por vocal y la lámpara sube mientras hay voz. En el valle del eco, Ilo dice una frase a cámara lenta, la dicen juntos y luego el niño la dice como le salga. Después, cada día vuelve uno de los tres durante un par de minutos, con palabras y frases que van cambiando. La app no mide ni valora cómo suena: solo sabe si hay voz. Vienen activados y un adulto puede apagarlos en «Plan de práctica»; la aventura sigue sin ellos.
+- **En qué se basa**: Son versiones en juego de técnicas que se usan en logopedia. Hablar al pulso de las sílabas, con elogio de los padres, redujo la disfemia en un estudio pequeño con niños de 6 a 11 años; sola, la técnica se abandonaba [60, 61]. Empezar la voz de forma suave es el eje de un programa intensivo alemán para niños de 6 a 9 años, con buenos resultados a un año frente a lista de espera [53]. La práctica corta, repartida y variada es la que mejor fija un aprendizaje motor del habla [62]. Las guías desaconsejan decirle a un niño «habla despacio» [35, 36]: por eso aquí nadie se lo pide; Ilo lo hace y el niño acompaña.
+- **Hipótesis por probar**: Que estos juegos sirvan fuera de un programa dirigido por un logopeda, que es donde se estudiaron. No hay datos en español, y en castellano el ritmo ya es bastante silábico, así que el efecto puede ser menor. Decir una frase a coro con otra persona suele salir fácil mientras dura, pero no hay prueba de que eso se traslade al habla de cada día. Que la práctica se mantenga porque el juego apetece tampoco está comprobado. Si vuestro logopeda trabaja de otra manera, apagadlos.
+
+#### Visitar a los amigos y el cuaderno de explorador
+
+Hipótesis
+
+- **Qué hace**: Desde el día siguiente a conocerlos, el niño puede visitar a cada personaje una vez al día y contarle algo: elige entre tres temas que van cambiando. Cada vez que cuenta, entrena la voz o hace una visita suma una práctica en su cuaderno de explorador. Al subir de rango elige una insignia.
+- **En qué se basa**: En las reglas del resto de la app: se celebra contar, no cómo sale; los premios se eligen y nunca salen al azar [13, 14]. El cuaderno no cuenta días seguidos y nunca baja: un día sin jugar no quita nada.
+- **Hipótesis por probar**: Que tener a quién contarle algo cada día dé ganas de hablar más, y que los rangos animen sin presionar. Es una idea nuestra; no viene de ningún estudio.
+
+#### El modo «juntos»: un adulto al lado, con su propio papel
+
+Moderada Guías
+
+- **Qué hace**: Se elige en «Ajustes». En este modo, el adulto tiene su papel en «Cuéntame, Ilo»: lee el consejo del día, responde a lo que el niño cuenta, espera y, en el nivel de conversación, se pasa con él el bastón de la palabra.
+- **En qué se basa**: Usar una app junto a un adulto mejora algo el aprendizaje en niños de 0 a 6 años [23], y los programas de práctica en casa se apoyan en un adulto formado [21].
+- **Qué no sabemos**: No hay metaanálisis para niños de 6 a 8 años.
+
+#### A solas con Ilo, y la misión para contárselo a alguien
+
+Hipótesis
+
+- **Qué hace**: El niño puede entrar solo en el mapa. Ilo le pregunta con tarjetas y le acompaña en cada juego. Al acabar el día, en el campamento, le da una misión pequeña para contarle algo a alguien de casa.
+- **En qué se basa**: En un estudio con 24 adultos, la disfemia casi desapareció cuando creían que nadie los escuchaba [59]. No se ha estudiado en niños, y un niño que habla con Ilo sabiendo que su voz se guarda no está del todo «a solas»: por eso es una hipótesis. El respaldo más sólido en edad escolar sigue pasando por la familia y el logopeda [21], y lo entrenado en una pantalla no se traslada solo a la vida real [15, 16]. Por eso el rato a solas acaba siempre en una misión con personas.
+- **Hipótesis por probar**: Que hablar a solas con Ilo quite presión a un niño de esta edad, y que lo ganado se traslade a hablar con personas gracias a la misión. No está comprobado. Lo revisaremos con el logopeda asesor antes de la beta.
+
+#### Cuaderno de voces y diario de evolución
+
+Hipótesis
+
+- **Qué hace**: Si un adulto lo activa, la app guarda en el dispositivo la voz del niño cuando cuenta algo. Una vez al mes, Ilo hace siempre la misma pregunta, «¿cómo ha ido tu día?». Los padres pueden escuchar las grabaciones en el diario y compartir con el logopeda las que elijan. La app no las analiza.
+- **En qué se basa**: La disfemia sube y baja de un día a otro, así que una sola grabación dice poco. El miedo y la evitación pesan más a medio plazo que la frecuencia de los atascos [10, 11]: por eso la guía de escucha pide fijarse en si cuenta más, con más ganas y con frases más largas, y no en contar atascos. La valoración de la fluidez es del logopeda.
+- **Hipótesis por probar**: Que escuchar cada mes la respuesta a una misma pregunta sirva a la familia y al logopeda para apreciar la evolución. No está comprobado. También vigilaremos que saberse grabado no cohíba al niño ni lleve a los padres a examinar su habla.
+
+#### Ilo se enciende con cualquier voz y no juzga
+
+Moderada Baja Inferencia
+
+- **Qué hace**: El micrófono detecta que hay voz, para encender la luz de Ilo. No reconoce palabras y no cuenta atascos. Solo guarda la voz si un adulto ha activado el cuaderno de voces, y nunca la analiza. Si no detecta la voz, se pulsa «Lo ha contado» o «¡Ya está!» e Ilo dice «¡Uy, el viento hacía ruido! Me vale».
+- **En qué se basa**: Los reconocedores de voz fallan más con niños y con habla con atascos [17, 18]. La detección automática de la tartamudez funciona en el laboratorio, casi siempre con adultos que hablan inglés [24]. En los juegos de logopedia, el riesgo más citado es la frustración tras varios fallos de la máquina [25].
+- **Inferencia nuestra**: Que hoy no sea fiable que una app cuente los atascos de un niño hispanohablante de 7 años. No hay validaciones en niños que hablen español.
+
+#### Se celebra la comunicación, no la fluidez
+
+Guías Moderada Baja
+
+- **Qué hace**: Ilo nunca dice «¡qué bien has hablado!». El camino se enciende por haber hecho la parada, se diga lo que se diga. Las misiones nunca piden hablar «sin atascarse».
+- **En qué se basa**: Las guías británica y estadounidense priorizan la comunicación eficaz y confiada [26, 27]. El miedo y la evitación pesan más a medio plazo que la frecuencia [10, 11]. Los adultos que tartamudean valoran peor la intervención que recibieron de niños y prefieren los enfoques centrados en las emociones y la comunicación [28].
+- **Qué no sabemos**: Qué efecto tiene que una máquina puntúe la fluidez de un niño: no hay ningún estudio. Por eso Hola Ilo no lo hace.
+
+#### «Cuéntame, Ilo»: de una palabra a una conversación
+
+Baja Inferencia
+
+- **Qué hace**: Es la primera parada de cada día. Ilo enseña una tarjeta y pregunta. Hay cinco niveles: palabra, frase corta, frase larga, pequeña historia y conversación por turnos. El nivel lo elige el logopeda o el adulto; la app nunca lo cambia a partir de la voz.
+- **En qué se basa**: Se inspira en programas que alargan poco a poco lo que dice el niño [29]. El orden de las tarjetas sigue lo que se sabe del español: dónde se concentran los atascos según el tipo de palabra y su complejidad [30, 31]. Las palabras salen de bases léxicas infantiles en español [32, 33].
+- **Inferencia nuestra**: Esos programas solo avanzan cuando el niño habla con fluidez. Nosotros avanzamos sin mirar la fluidez, porque la app no la juzga. Es una adaptación nuestra, no algo estudiado.
+- **Qué no sabemos**: No hay estudios en español sobre este tipo de práctica a los 6-9 años.
+
+#### «Ilo también se atasca» y «Elige cómo escuchar»
+
+Alta Guías Moderada Hipótesis
+
+- **Qué hace**: Ilo se atasca a veces, con calma, y sigue. En «Elige cómo escuchar», el niño decide si esperarle, terminarle la palabra o decirle que vaya despacio, e Ilo cuenta cómo le sienta cada una. Hay un ensayo con títeres para decir, si quiere, «a veces tartamudeo».
+- **En qué se basa**: A esta edad ya hay conciencia y, a veces, vergüenza [12]. Las guías piden hablar del tema con naturalidad y esperar sin terminar las palabras [34, 35, 36]. Decir «tartamudeo» sin pedir perdón mejora cómo lo perciben los oyentes adultos; en niños los datos son escasos [37].
+- **Hipótesis por probar**: Que un personaje que se atasca ayude a normalizar la disfemia y nadie lo viva como una burla. Antes de publicarlo, su forma de atascarse la revisarán adultos que tartamudean y se probará con niños.
+
+#### Camino encendido, farolillos y tesoros, sin enganche
+
+Alta Moderada Baja
+
+- **Qué hace**: Cada parada hecha enciende su tramo del camino, cada visita deja un farolillo y los tesoros de la guarida los elige el niño. Nada caduca, nada se reinicia y no hay rachas, premios al azar ni avisos al niño.
+- **En qué se basa**: Las recompensas tangibles y esperadas minan la motivación propia; el comentario informativo la aumenta [13, 14]. Las apps infantiles más usadas están llenas de diseño manipulador [38]. En niños, retirar pronto el comentario del adulto les fue peor que a los adultos [39]: por eso el adulto elogia a menudo al principio y lo va espaciando muy poco a poco.
+
+#### Misiones y «Ratito juntos», fuera de la pantalla
+
+Alta Guías Baja
+
+- **Qué hace**: Dos o tres misiones por semana para la vida real, que el niño marca él mismo. Y cinco minutos de juego sin pantallas, de 3 a 5 veces por semana, siguiendo su juego y escuchando qué dice, no cómo.
+- **En qué se basa**: Lo entrenado en pantalla no se generaliza solo [15, 16]; los programas con más respaldo practican en situaciones reales con un adulto [21]. El «tiempo especial» es una pauta del Michael Palin Centre [34], y su programa con padres para menores de 7 años mostró mejoras en un estudio sin grupo de control [40].
+- **Qué no sabemos**: El efecto propio del ratito a los 6-9 años no se ha estudiado por separado.
+
+#### Cápsulas para padres y guía de qué decir
+
+Alta Moderada Guías
+
+- **Qué hace**: Una cápsula de 2 minutos por semana con una sola acción y un ensayo: esperar, dejar el «despacio» y el «respira», hablar más pausado, elogiar lo que cuenta.
+- **En qué se basa**: En familias de niños con TDAH, el entrenamiento de padres mejora la crianza, y las técnicas concretas pesan más que la teoría [19, 20]. Casi todos los padres sienten preocupación o culpa [41]. Las asociaciones desaconsejan los consejos de habla y recomiendan esperar y bajar el ritmo propio [35, 36, 34].
+- **Qué no sabemos**: Esos estudios de entrenamiento de padres no son de disfemia. Que el formato de cápsula sirva a estas familias es una inferencia que comprobaremos en la beta.
+
+#### Un registro semanal, no un número del día
+
+Moderada Inferencia
+
+- **Qué hace**: Un minuto el domingo: ganas de hablar, evitación, participación, y vuestra confianza y preocupación. Las tendencias aparecen a partir de la cuarta semana. La valoración diaria de 0 a 10 solo aparece si la pauta vuestro logopeda, y la app no calcula nada con ella.
+- **En qué se basa**: La disfemia varía tanto de un día a otro que una medida aislada dice muy poco [6, 7]. La valoración de 0 a 10 de los padres, calibrada con el logopeda, es la medida viable en casa, sobre todo estudiada en preescolares [42, 21].
+- **Inferencia nuestra**: Las tres preguntas del domingo son un seguimiento propio, no un test validado. Por eso todo el panel lleva el pie «Valoraciones de los padres. No es una medida clínica ni un diagnóstico».
+
+#### Funciona sin leer, con botones grandes
+
+Guías Moderada
+
+- **Qué hace**: Ilo lo explica todo con su voz, una idea cada vez, con un botón «otra vez». Los botones del niño son grandes y están separados.
+- **En qué se basa**: Las guías de diseño para niños piden poco texto, instrucciones habladas y botones grandes [43]. Con síntomas de TDAH, las dificultades de lectura son más frecuentes [44].
+
+#### El habla, siempre en calma
+
+Baja Moderada
+
+- **Qué hace**: Colores cálidos, movimiento lento y música opcional. Los juegos más movidos (tocar luces, seguir un camino) son de manos, sin hablar. Hay un modo de bajo estímulo.
+- **En qué se basa**: En niños que tartamudean, la excitación emocional, también la alegre, se asocia a más atascos [45].
+
+#### Lejos de la hora de dormir, y poca pantalla
+
+Guías Inferencia
+
+- **Qué hace**: En la hora antes de acostarse la aventura no se abre y no hay recordatorios. La app recomienda la tarde, después del cole o de la merienda.
+- **En qué se basa**: Las guías pediátricas recomiendan evitar las pantallas antes de dormir [46], y en niños con TDAH el sueño forma parte del apoyo conductual [47]. La Asociación Española de Pediatría recomienda menos de una hora diaria de pantallas a los 7-12 años [48].
+- **Inferencia nuestra**: Que con sueño hablar cuesta más es una deducción razonable, no un dato medido en estos niños.
+
+### Lo que no sabemos todavía
+
+- **El pronóstico de un niño concreto.** A los 7 años, que la disfemia desaparezca sigue siendo posible, pero ya no es lo más frecuente, y nadie puede predecir un caso concreto [49, 50, 51].
+- **Qué técnica funciona mejor a esta edad.** Solo hay estudios preliminares, casi todos en alemán o en inglés, y ninguno en español [9, 52, 53].
+- **Si la disfemia y el TDAH comparten un mecanismo.** Coinciden con frecuencia [54, 55], pero los padres ven más dificultades de atención que las pruebas de laboratorio [56].
+- **Qué hace la medicación del TDAH con la disfemia.** Puede mejorarla, empeorarla o no cambiarla, y no se pueden hacer recomendaciones [57]. Si notáis cambios, habladlo con quien la prescribe, y nunca la cambiéis por vuestra cuenta.
+- **Qué efecto tiene que una máquina puntúe a un niño.** No hay estudios [28].
+- **Si hablar a solas con Ilo se traslada a hablar con personas.** Es una hipótesis nuestra, sin estudios en niños. La misión del final está para tender ese puente, y tampoco sabemos todavía si lo consigue.
+- **Si la aventura con mapa ayuda o distrae.** Es un piloto. No sabemos si el mapa sostiene las ganas de contar o si se lleva la atención a los juegos, ni si los juegos de atención y de memoria sirven de algo fuera de la pantalla [15, 16].
+- **Si una app como esta ayuda.** Ninguna app de tartamudez tiene ensayos controlados publicados; lo más parecido es un piloto con adultos, sin grupo de control y sin revisión por pares [58]. Hola Ilo tampoco tiene estudios propios todavía.
+- **Si sirve igual a niñas y a niños.** En los estudios que hemos revisado, la mayoría de los participantes son varones. Lo vigilaremos en la beta.
+
+### Cómo lo vamos a comprobar
+
+1. **Revisión antes de la beta:** contenido revisado por escrito por un logopeda asesor; Ilo, por al menos dos adultos que tartamudean.
+2. **Beta con familias y logopedas:** mide si se entiende, si se disfruta y cuánto cansa a la familia. No mide eficacia, y la app no nos envía datos: aprendemos por entrevistas.
+3. **Un piloto con una universidad:** con el protocolo registrado antes de empezar y la aprobación de un comité de ética.
+4. **Publicar lo que salga:** los resultados se publicarán, sean buenos o malos, y esta página los recogerá.
+
+### Referencias
+
+Cada referencia indica el dossier interno del que procede. Damos autores, año y revista con su enlace; en las guías y páginas web, el organismo que las publica.
+
+1. Sackett DL, et al. (1996). *BMJ* 312:71-72. · matriz de trazabilidad, P16
+2. American Speech-Language-Hearing Association (ASHA). Evidence-Based Practice (EBP). Página web. [www.asha.org/research/ebp/](https://www.asha.org/research/ebp/) · matriz de trazabilidad, P16
+3. Dworzynski K, et al. (2007). *Am J Speech Lang Pathol* 16:169-178. [doi.org/10.1044/1058-0360(2007/021)](https://doi.org/10.1044/1058-0360(2007/021)) · dossier 01, ref. 6
+4. Polikowsky HG, et al. (2025). *Nat Genet* 57:1835-1847. [doi.org/10.1038/s41588-025-02267-2](https://doi.org/10.1038/s41588-025-02267-2) · dossier 01, ref. 16
+5. Chow HM, et al. (2023). *Dev Cogn Neurosci* 60:101224. [doi.org/10.1016/j.dcn.2023.101224](https://doi.org/10.1016/j.dcn.2023.101224) · dossier 01, ref. 18
+6. Rasoli Jokar AH, et al. (2025). *Am J Speech Lang Pathol* 34:1992-2009. [doi.org/10.1044/2025_AJSLP-24-00341](https://doi.org/10.1044/2025_AJSLP-24-00341) · dossier 01, ref. 25
+7. Constantino CD, et al. (2016). *J Commun Disord* 60:39-50. [doi.org/10.1016/j.jcomdis.2016.02.001](https://doi.org/10.1016/j.jcomdis.2016.02.001) · dossier 01, ref. 23
+8. Brignell A, Krahe M, Downes M, Kefalianos E, Reilly S, Morgan A. (2021). *J Fluency Disord* 70:105843. [doi.org/10.1016/j.jfludis.2021.105843](https://doi.org/10.1016/j.jfludis.2021.105843) · dossier 02, ref. 1
+9. Johnson G, Onslow M, Horton S, Kefalianos E. (2023). *J Fluency Disord* 78:106015. [doi.org/10.1016/j.jfludis.2023.106015](https://doi.org/10.1016/j.jfludis.2023.106015) · dossier 02, ref. 2
+10. Iverach L, Jones M, McLellan LF, et al. (2016). *J Fluency Disord* 49:13-28. [doi.org/10.1016/j.jfludis.2016.07.002](https://doi.org/10.1016/j.jfludis.2016.07.002) · dossier 05, ref. 8
+11. Bernard R, Hofslundsengen H, Frazier Norbury C. (2022). *J Speech Lang Hear Res* 65(2):624-644. [doi.org/10.1044/2021_JSLHR-21-00236](https://doi.org/10.1044/2021_JSLHR-21-00236) · dossier 05, ref. 6
+12. Guttormsen LS, Kefalianos E, Næss KA. (2015). *J Fluency Disord* 46:1-14. [doi.org/10.1016/j.jfludis.2015.08.001](https://doi.org/10.1016/j.jfludis.2015.08.001) · dossier 05, ref. 4
+13. Deci EL, Koestner R, Ryan RM. (1999). *Psychol Bull* 125(6):627-668. [doi.org/10.1037/0033-2909.125.6.627](https://doi.org/10.1037/0033-2909.125.6.627) · dossieres 05 y 06
+14. Henderlong J, Lepper MR. (2002). *Psychol Bull* 128(5):774-795. [doi.org/10.1037/0033-2909.128.5.774](https://doi.org/10.1037/0033-2909.128.5.774) · dossier 05, ref. 41
+15. Kassai R, Futo J, Demetrovics Z, Takacs ZK. (2019). *Psychol Bull* 145(2):165-188. [doi.org/10.1037/bul0000180](https://doi.org/10.1037/bul0000180) · dossier 06, ref. 15
+16. Sala G, Gobet F. (2020). *Psychon Bull Rev* 27(3):423-434. [doi.org/10.3758/s13423-019-01681-y](https://doi.org/10.3758/s13423-019-01681-y) · dossier 06, ref. 16
+17. Lea C, et al. (2023). *CHI '23* (actas de congreso). [doi.org/10.1145/3544548.3581224](https://doi.org/10.1145/3544548.3581224) · dossier 08, ref. 30
+18. Fan R, Balaji Shankar N, Alwan A. (2024). *Interspeech 2024* (actas de congreso). [doi.org/10.21437/interspeech.2024-1353](https://doi.org/10.21437/interspeech.2024-1353) · dossier 08, ref. 34
+19. Daley D, van der Oord S, Ferrin M, et al. (2014). *J Am Acad Child Adolesc Psychiatry*. [doi.org/10.1016/j.jaac.2014.05.013](https://doi.org/10.1016/j.jaac.2014.05.013) · dossier 03, ref. 17
+20. Dekkers TJ, Hornstra R, van der Oord S, et al. (2022). *J Am Acad Child Adolesc Psychiatry*. [doi.org/10.1016/j.jaac.2021.06.015](https://doi.org/10.1016/j.jaac.2021.06.015) · dossier 03, ref. 18
+21. Onslow M, Webber M, Harrison E, et al. (2025). *The Lidcombe Program Treatment Guide*, versión 1.7c. University of Technology Sydney (guía clínica). [www.uts.edu.au/research/centres/australian-stuttering-research-centre/resources/lidcombe-program](https://www.uts.edu.au/research/centres/australian-stuttering-research-centre/resources/lidcombe-program) · dossier 02, ref. 11
+22. Hiniker A, Suh H, Cao S, Kientz JA. (2016). *Proc. CHI 2016*: 648-660. · dossier 06, ref. 33
+23. Taylor G, Sala G, Kolak J, Gerhardstein P, Lingwood J. (2024). *Educ Res Rev* 44:100614. [doi.org/10.1016/j.edurev.2024.100614](https://doi.org/10.1016/j.edurev.2024.100614) · dossier 06, ref. 35
+24. Rasoli Jokar AH, Khoshnevis A, Saber-Moghadam R. (2026). *J Fluency Disord* 88:106222. [doi.org/10.1016/j.jfludis.2026.106222](https://doi.org/10.1016/j.jfludis.2026.106222) · dossier 07, ref. 1
+25. Saeedi S, Bouraghi H, Seifpanahi MS, Ghazisaeedi M. (2022). *J Healthc Eng* 2022:4814945. [doi.org/10.1155/2022/4814945](https://doi.org/10.1155/2022/4814945) · dossier 06, ref. 18
+26. American Speech-Language-Hearing Association (ASHA). Practice Portal: Fluency Disorders. Página web, consultada el 4-12-2026. [www.asha.org/practice-portal/clinical-topics/fluency-disorders/](https://www.asha.org/practice-portal/clinical-topics/fluency-disorders/) · dossier 02, ref. 29
+27. Royal College of Speech and Language Therapists (RCSLT). Stammering guidance (actualizada en octubre de 2025). [www.rcslt.org/members/clinical-guidance/stammering-and-cluttering/stammering-guidance/](https://www.rcslt.org/members/clinical-guidance/stammering-and-cluttering/stammering-guidance/) · dossier 02, ref. 30
+28. Phillips MC, Spaulding TJ. (2025). *J Speech Lang Hear Res* 68(10):4645-4672. [doi.org/10.1044/2025_JSLHR-24-00792](https://doi.org/10.1044/2025_JSLHR-24-00792) · dossier 05, ref. 55
+29. Ryan BP, Van Kirk Ryan B. (1995). *J Speech Hear Res* 38(1):61-75. [doi.org/10.1044/jshr.3801.61](https://doi.org/10.1044/jshr.3801.61) · dossier 02, ref. 25
+30. Au-Yeung J, Gomez IV, Howell P. (2003). *J Speech Lang Hear Res* 46(3):754-765. [doi.org/10.1044/1092-4388(2003/060)](https://doi.org/10.1044/1092-4388(2003/060)) · dossier 02, ref. 35
+31. Howell P, Au-Yeung J. (2007). *Clin Linguist Phon* 21(2):111-127. [doi.org/10.1080/02699200600709511](https://doi.org/10.1080/02699200600709511) · dossier 02, ref. 36
+32. Corral S, Ferrero M, Goikoetxea E. (2009). *Behav Res Methods* 41(4):1009-1017. [doi.org/10.3758/BRM.41.4.1009](https://doi.org/10.3758/BRM.41.4.1009) · dossier 02, ref. 38
+33. Alonso MA, Fernández A, Díez E. (2015). *Behav Res Methods* 47(1):268-274. [doi.org/10.3758/s13428-014-0454-2](https://doi.org/10.3758/s13428-014-0454-2) · dossier 02, ref. 39
+34. Michael Palin Centre for Stammering. Tips for parents. Página web, consultada el 4-12-2026. [michaelpalincentreforstammering.org/about-stammering/parents/tips-for-parents](https://michaelpalincentreforstammering.org/about-stammering/parents/tips-for-parents) · dossier 05, ref. 37
+35. Stamma (British Stammering Association). Talking with a child who stammers. Página web, consultada el 4-12-2026. [stamma.org/talking-child-who-stammers](https://stamma.org/talking-child-who-stammers) · dossier 02, ref. 31
+36. The Stuttering Foundation. 7 tips for talking with your child. Página web, consultada el 4-12-2026. [www.stutteringhelp.org/7-tips-talking-your-child](https://www.stutteringhelp.org/7-tips-talking-your-child) · dossier 02, ref. 32
+37. Coalson GA, Rodriguez J, Albaum RL, Allen CG, Byrd CT. (2026). *J Fluency Disord* 88:106200. [doi.org/10.1016/j.jfludis.2026.106200](https://doi.org/10.1016/j.jfludis.2026.106200) · dossier 05, ref. 22
+38. Radesky J, Hiniker A, McLaren C, et al. (2022). *JAMA Netw Open* 5(6):e2217641. [doi.org/10.1001/jamanetworkopen.2022.17641](https://doi.org/10.1001/jamanetworkopen.2022.17641) · dossier 06, ref. 29
+39. Sullivan KJ, Kantak SS, Burtner PA. (2008). *Phys Ther* 88(6):720-732. [doi.org/10.2522/ptj.20070196](https://doi.org/10.2522/ptj.20070196) · dossier 06, ref. 11
+40. Millard SK, Zebrowski P, Kelman E. (2018). *Am J Speech Lang Pathol* 27(3S):1211-1223. [doi.org/10.1044/2018_AJSLP-ODC11-17-0199](https://doi.org/10.1044/2018_AJSLP-ODC11-17-0199) · dossier 05, ref. 33
+41. Langevin M, Packman A, Onslow M. (2010). *J Commun Disord* 43(5):407-423. [doi.org/10.1016/j.jcomdis.2010.05.003](https://doi.org/10.1016/j.jcomdis.2010.05.003) · dossier 05, ref. 34
+42. Onslow M, et al. (2018). *J Speech Lang Hear Res* 61:811-819. [doi.org/10.1044/2017_JSLHR-S-16-0448](https://doi.org/10.1044/2017_JSLHR-S-16-0448) · dossier 01, ref. 21
+43. Liu F. (2018). Design for kids based on their stage of physical development. Nielsen Norman Group (guía de diseño). [www.nngroup.com/articles/children-ux-physical-development/](https://www.nngroup.com/articles/children-ux-physical-development/) · dossier 06, ref. 6
+44. Czamara D, et al. (2013). *PLoS One* 8(5):e63859. [doi.org/10.1371/journal.pone.0063859](https://doi.org/10.1371/journal.pone.0063859) · dossier 06, ref. 2
+45. Choi D, Conture EG, Walden TA, Jones RM, Kim H. (2016). *J Speech Lang Hear Res* 59(4):616-630. [doi.org/10.1044/2015_JSLHR-S-14-0357](https://doi.org/10.1044/2015_JSLHR-S-14-0357) · dossier 06, ref. 36
+46. American Academy of Pediatrics (HealthyChildren.org). Helping kids thrive in a digital world: AAP policy explained. Página web. [www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-aap-policy-explained.aspx](https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-aap-policy-explained.aspx) · dossier 03, ref. 35
+47. Malkani MK, Pestell CF, Sheridan AMC, et al. (2022). *J Atten Disord*. [doi.org/10.1177/10870547221106239](https://doi.org/10.1177/10870547221106239) · dossier 03, ref. 22
+48. Asociación Española de Pediatría (2024). Actualización del Plan Digital Familiar (nota de prensa del 5-12-2024). [aeped.es/sites/default/files/20241205_ndp_aep_actualizacion_plan_digital_familiar_def.pdf](https://aeped.es/sites/default/files/20241205_ndp_aep_actualizacion_plan_digital_familiar_def.pdf) · dossier 03, ref. 32
+49. Kefalianos E, et al. (2017). *J Speech Lang Hear Res* 60:2828-2839. [doi.org/10.1044/2017_JSLHR-S-16-0205](https://doi.org/10.1044/2017_JSLHR-S-16-0205) · dossier 01, ref. 5
+50. Howell P, Davis S. (2011). *J Dev Behav Pediatr* 32:196-205. [doi.org/10.1097/DBP.0b013e31820fd4a9](https://doi.org/10.1097/DBP.0b013e31820fd4a9) · dossier 01, ref. 12
+51. Singer CM, et al. (2020). *J Speech Lang Hear Res* 63:2995-3018. [doi.org/10.1044/2020_JSLHR-20-00096](https://doi.org/10.1044/2020_JSLHR-20-00096) · dossier 01, ref. 7
+52. Kohmäscher A, Primaßin A, Heiler S, Avelar PDC, Franken MC, Heim S. (2023). *J Speech Lang Hear Res* 66(11):4191-4205. [doi.org/10.1044/2023_JSLHR-23-00224](https://doi.org/10.1044/2023_JSLHR-23-00224) · dossier 02, ref. 19
+53. Euler HA, Merkel A, Hente K, Neef N, Wolff von Gudenberg A, Neumann K. (2021). *J Commun Disord* 89:106073. [doi.org/10.1016/j.jcomdis.2020.106073](https://doi.org/10.1016/j.jcomdis.2020.106073) · dossier 02, ref. 18
+54. Walsh B, Tichenor SE, Gerwin KL. (2025). *J Speech Lang Hear Res* 68(6):2741-2758. [doi.org/10.1044/2025_JSLHR-24-00668](https://doi.org/10.1044/2025_JSLHR-24-00668) · dossier 04, ref. 1
+55. Druker K, Hennessey N, Mazzucchelli T, Beilby J. (2019). *J Fluency Disord* 59:80-90. [doi.org/10.1016/j.jfludis.2018.11.002](https://doi.org/10.1016/j.jfludis.2018.11.002) · dossier 04, ref. 2
+56. Ofoe LC, Anderson JD, Ntourou K. (2018). *J Speech Lang Hear Res* 61(7):1626-1648. [doi.org/10.1044/2018_JSLHR-S-17-0372](https://doi.org/10.1044/2018_JSLHR-S-17-0372) · dossier 04, ref. 10
+57. Horton SE, Forbes EJ, Scheffer IE, Reilly S, Shepherd DA, Morgan AT. (2025). *Neurosci Biobehav Rev* 179:106427. [doi.org/10.1016/j.neubiorev.2025.106427](https://doi.org/10.1016/j.neubiorev.2025.106427) · dossier 04, ref. 30
+58. Shethia U, Inamdar V, Kulkarni V. (2025). Preprint sin revisión por pares, arXiv:2503.02743. [arxiv.org/abs/2503.02743](https://arxiv.org/abs/2503.02743) · dossier 07, ref. 40
+59. Jackson ES, Miller LR, Warner HJ, Yaruss JS (2021). Adults who stutter do not stutter during private speech. *Journal of Fluency Disorders* 70:105878. [doi:10.1016/j.jfludis.2021.105878](https://doi.org/10.1016/j.jfludis.2021.105878)
+60. Andrews C, O'Brian S, Onslow M, Packman A, Menzies R, Lowe R. (2016). *J Fluency Disord* 48:44-55. [doi.org/10.1016/j.jfludis.2016.06.001](https://doi.org/10.1016/j.jfludis.2016.06.001) · dossier 02, ref. 14
+61. Australian Stuttering Research Centre. (2023). *Oakville Program Treatment Guide*, v1.3. University of Technology Sydney. · dossier 02, ref. 16
+62. Maas E, Robin DA, Austermann Hula SN, et al. (2008). *Am J Speech Lang Pathol* 17(3):277-298. [doi.org/10.1044/1058-0360(2008/025)](https://doi.org/10.1044/1058-0360(2008/025)) · dossier 02, ref. 34
+
+#### ¿Veis un error o un estudio que falta?
+
+Nos ayuda mucho. Escribidnos a [hola@holailo.com](mailto:hola@holailo.com) y lo revisaremos. Las correcciones se anotan con fecha.
+
+---
+
+Página: Política de privacidad · https://holailo.com/privacidad.html
+
+## Vuestros datos se quedan en vuestro dispositivo
+
+Hola Ilo no tiene cuentas, ni servidores, ni publicidad, ni analítica. La voz de vuestro hijo solo se guarda si vosotros lo activáis, y se queda en el dispositivo. Aquí os lo contamos con detalle y sin letra pequeña.
+
+En vigor desde el 8 de diciembre de 2026. Última revisión: 11 de diciembre de 2026
+
+### En treinta segundos
+
+- Todo lo que registráis en Hola Ilo se guarda **solo en vuestro iPhone o iPad**. Nosotros no lo recibimos nunca.
+- El micrófono enciende la luz de Ilo cuando alguien habla. **Solo guarda la voz si un adulto activa el cuaderno de voces**, que viene apagado y se puede apagar cuando queráis.
+- Las grabaciones se quedan **solo en el dispositivo**, fuera de la copia de iCloud, y se borran solas pasado el plazo que elijáis. La app no las analiza ni reconoce palabras.
+- El informe para el logopeda y las grabaciones **solo salen si vosotros los compartís**.
+- Podéis **borrarlo todo** cuando queráis desde «Ajustes».
+- En la ficha del App Store, Hola Ilo declara «Datos no recopilados».
+
+#### Para contárselo a vuestro hijo
+
+«Ilo ve que hay voz. Si papá o mamá han encendido el cuaderno de voces, Ilo guarda lo que le cuentas, y siempre te avisa antes. Si no quieres, pulsa “No guardes esto”.»
+
+Si pregunta más: «Tu voz, tus caras, tus luces y tus farolillos viven solo en este móvil. Solo papá o mamá pueden oír lo que guardó Ilo, y nadie más, salvo que se lo enseñen a tu logopeda».
+
+### 1. Quién es el responsable
+
+Hola Ilo la publica Alfonso José García Bañón, que es el responsable de los datos que se tratan (los de la web y la lista de espera: la app no nos envía ninguno). Para cualquier pregunta sobre privacidad, escribidnos a [hola@holailo.com](mailto:hola@holailo.com).
+
+### 2. Qué guarda la app y dónde
+
+Para funcionar, Hola Ilo guarda en vuestro dispositivo, y solo allí:
+
+- **El perfil del niño:** un alias o nombre de pila, el año de nacimiento y sus preferencias (volúmenes, modo de bajo estímulo). El nombre solo se usa en las tarjetas para abuelos y colegio.
+- **La práctica:** fecha y duración de cada visita a la aventura, paradas hechas, misiones, ratitos juntos y la cara que elige al final («Contento», «Triste» o «No quiero decirlo», por ejemplo).
+- **Lo que anotáis vosotros:** el registro del domingo, vuestra confianza y preocupación, el diario (por ejemplo, sueño, colegio o cambios de medicación) y, solo si la pauta vuestro logopeda, la valoración diaria de 0 a 10.
+- **El plan de práctica:** actividades activadas, nivel, palabras de práctica y quién dijo activar cada actividad y cuándo.
+- **Lo que lleva hecho en la aventura:** las paradas del mapa, lo que eligió tocando en cada una, los tesoros de su guarida, las visitas a sus amigos, las insignias de su cuaderno de explorador, sus luces y sus farolillos.
+- **El código de entrada de la zona de adultos:** las cuatro cifras que elegís. No se guarda el código tal cual, sino una huella calculada a partir de él.
+- **El diario de evolución:** por cada día, los minutos que ha hablado, cómo dijo sentirse y qué hizo.
+- **Las grabaciones de su voz,** solo si activáis el cuaderno de voces. Lo explicamos en el apartado 4.
+
+Estos datos hablan de la salud y de la vida de un menor. Por eso no salen del dispositivo, se guardan con la protección de datos completa del sistema y decidís sobre ellos quienes ejercéis la patria potestad.
+
+### 3. El micrófono
+
+Hola Ilo pide permiso para usar el micrófono con este texto: «Ilo usa el micrófono para encender su luz cuando alguien habla y, solo si un adulto lo activa, para guardar la voz en este dispositivo. No se envía a ningún sitio.».
+
+El micrófono tiene dos usos:
+
+- **Encender la luz de Ilo, siempre.** La app mide, en el propio dispositivo y al momento, si hay voz y con cuánta fuerza. Para esto no guarda el sonido.
+- **Guardar la voz, solo si lo activáis.** Si un adulto enciende el cuaderno de voces, la app guarda la voz del niño en los turnos en que cuenta algo. Si está apagado, no se guarda ningún audio.
+
+En los dos casos:
+
+- No se envía audio a ningún sitio.
+- No se reconocen palabras, no se identifica quién habla, no se cuentan atascos y no se sacan conclusiones sobre emociones.
+- Mientras escucha, veréis la luz de Ilo con un pequeño icono, además del indicador del sistema.
+- Si no dais permiso, todo funciona igual tocando la pantalla, y no se puede guardar la voz.
+
+### 4. Las grabaciones de voz (cuaderno de voces)
+
+El cuaderno de voces es voluntario y viene apagado. Hola Ilo funciona entera sin él.
+
+#### Quién lo activa
+
+Solo un adulto, al configurar la app o después en «Ajustes», tras la barrera para adultos y con un consentimiento expreso y separado. Se puede apagar cuando queráis: desde ese momento no se guarda nada más.
+
+#### Qué se guarda
+
+La voz del niño en cada turno en que cuenta algo. Una vez al mes, además, una «grabación de referencia»: Ilo hace siempre la misma pregunta, «¿cómo ha ido tu día?», para que podáis comparar con el paso de los meses. Como el micrófono no distingue voces, la grabación puede recoger también otras voces o sonidos cercanos.
+
+#### El niño siempre lo sabe
+
+Ilo se lo dice al empezar. Mientras se guarda hay una señal visible en la pantalla. Y hay un botón, «No guardes esto», que el niño puede pulsar.
+
+#### Dónde se guarda
+
+Solo en vuestro iPhone o iPad. Sin servidores y sin cuentas. Las grabaciones quedan fuera de la copia de seguridad de iCloud y se guardan cifradas con la protección de archivos de iOS.
+
+#### Quién puede oírlas
+
+Solo quien abra el diario de evolución, en la zona de adultos, que se protege con Face ID, Touch ID o el código del dispositivo. Nosotros no las recibimos ni podemos oírlas. El niño no puede abrir el diario desde su parte de la app. Si el dispositivo no tiene código de desbloqueo, el diario no puede protegerse: ponedle uno.
+
+#### Cuánto tiempo
+
+Se borran solas pasado el plazo que elijáis: 1 mes, 6 meses o guardarlas siempre. Si no cambiáis nada, son 6 meses.
+
+#### Cómo se borran
+
+En el diario podéis borrar cada grabación por separado. En «Ajustes» hay un botón «Borrar todas». Borrar la app también las borra.
+
+#### Cuándo salen del dispositivo
+
+Solo si un adulto comparte una grabación, una a una, con la hoja de compartir del sistema; por ejemplo, con vuestro logopeda. Desde ese momento, esa copia la custodia quien la recibe.
+
+#### Qué no hacemos con ellas
+
+La app no analiza la voz: no cuenta atascos, no pone notas, no transcribe y no reconoce palabras. No las usamos para entrenar nada, porque no salen de vuestro dispositivo.
+
+### 5. Lo que no hacemos
+
+- No hay cuentas ni inicio de sesión.
+- No hay servidores propios: la app no se conecta a internet para funcionar y todo el contenido viene dentro.
+- No hay publicidad, ni analítica, ni informes de uso, ni kits de terceros dentro de la app.
+- No vendemos ni cedemos datos, porque no los tenemos.
+- No hay notificaciones para el niño. Los recordatorios son para el adulto, como mucho uno al día, y se programan en el propio dispositivo.
+
+### 6. Cuándo pueden salir datos del dispositivo
+
+#### Cuando vosotros compartís algo
+
+El informe para el logopeda (PDF y CSV), las tarjetas para abuelos y colegio y las grabaciones del cuaderno de voces están en el dispositivo. Solo salen si los compartís con la hoja de compartir del sistema, y van a quien elijáis: por correo, mensajería o impresos. Desde ese momento, esa copia la custodia quien la recibe.
+
+#### Cuando valoráis o recomendáis Hola Ilo
+
+Desde la versión 1.1, en la zona de adultos hay dos botones. «Recomendar Hola Ilo» abre la hoja de compartir del sistema con un texto corto y el enlace a esta web: no lleva ningún dato vuestro y va a quien elijáis. «Valorar Hola Ilo en el App Store» abre la tienda. Además, cuando la app lleva unos días en uso, puede enseñar a los adultos la ventana de valoración de Apple, como mucho una vez por versión. La valoración la recoge Apple con vuestra cuenta, igual que si la escribierais en la tienda: la app no la ve, no sabe si habéis respondido y no envía nada. Nosotros solo vemos lo que ve cualquiera en la tienda. El niño no ve esos botones ni esa ventana.
+
+#### En la copia de seguridad de vuestro dispositivo
+
+Si tenéis activada la copia de seguridad de iCloud o del ordenador, el sistema puede incluir los datos de Hola Ilo en ella, igual que los de otras apps. Las grabaciones de voz son la excepción: la app las deja fuera de la copia. Esa copia la gestiona Apple en vuestra cuenta, no nosotros. Si preferís que Hola Ilo no entre en la copia de iCloud, podéis desactivarla para esta app en los ajustes de iCloud de vuestro iPhone o iPad.
+
+#### Pagos
+
+Hola Ilo es gratis y no tiene compras ni suscripciones, así que no hay datos de pago. Apple solo nos ofrece cifras de descargas agregadas y anónimas.
+
+### 7. Por qué este diseño
+
+Hemos diseñado Hola Ilo para no tener que tratar los datos de vuestra familia. La autoridad francesa de protección de datos (CNIL) considera que, cuando una app guarda los datos solo en el dispositivo, sin conexión a un servicio externo, el editor no los trata. La Agencia Española de Protección de Datos no se ha pronunciado de la misma forma, así que no lo damos por seguro: por eso os explicamos todo igualmente y os damos el control completo.
+
+### 8. Cómo borrarlo todo
+
+En la zona de padres, «Ajustes» → «Borrar todos los datos». Se borran los registros, el diario, las grabaciones de voz, el plan de práctica, los mapas de la aventura con sus tesoros e insignias, el camino de farolillos y el código de entrada de la zona de adultos. No se puede deshacer: si queréis guardar algo para el logopeda, exportad antes el informe. Para borrar solo las grabaciones, usad «Borrar todas». Borrar la app del dispositivo también borra sus datos (salvo las copias de seguridad que ya existieran).
+
+### 9. Vuestros derechos
+
+Como no recibimos los datos de la app, los tenéis vosotros y podéis verlos, exportarlos y borrarlos en cualquier momento. Si nos escribís, también podéis pedirnos acceso, rectificación, supresión, limitación, portabilidad u oposición sobre lo que nos hayáis enviado, en [hola@holailo.com](mailto:hola@holailo.com). Y siempre podéis reclamar ante la Agencia Española de Protección de Datos ([www.aepd.es](https://www.aepd.es)).
+
+### 10. Esta web y nuestro correo
+
+- **Sin cookies ni rastreo.** holailo.com no usa cookies, ni analítica, ni fuentes, vídeos o código de terceros. No hay banner de cookies porque no hace falta.
+- **Alojamiento.** La web se sirve desde GitHub Pages, un servicio de GitHub, que, como cualquier servidor, puede registrar datos técnicos de cada visita (como la dirección IP) por seguridad, según su propia política.
+- **Lista de espera y correos.** Si nos escribís, guardamos vuestra dirección y vuestro mensaje solo para responderos o para avisaros del lanzamiento, una vez. Después borramos la dirección. El correo lo recibimos en Gmail, dentro de Google Workspace: Google lo guarda por encargo nuestro y puede tratarlo fuera del Espacio Económico Europeo, con las garantías de su contrato de tratamiento de datos. La base es vuestro consentimiento, y podéis retirarlo con un correo.
+
+### 11. Pruebas y estudios
+
+La app publicada no nos envía datos, tampoco durante la beta. Si alguna vez os invitamos a una prueba, una entrevista o un estudio, será aparte, con información por escrito, el consentimiento de quien ejerce la patria potestad, el asentimiento del niño y la posibilidad de retiraros sin dar explicaciones.
+
+### 12. Cambios en esta política
+
+Si cambia algo importante, lo diremos en esta página con fecha y, si afecta a la app, en las notas de la versión. Nunca empezaremos a recoger datos sin pediros permiso antes.

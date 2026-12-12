@@ -1,0 +1,331 @@
+> Hola Ilo · Portada · versión en texto de https://holailo.com/
+
+Juegos de voz y conversación · iPhone y iPad
+
+# Para que tu hijo hable con confianza, a su manera.
+
+Una aventura en la que hablar enciende el bosque. Un rato al día, a solas con Ilo o juntos, y una guía para que la familia acompañe. Sin notas, sin prisa y sin anuncios.
+
+- Gratis, sin compras
+- Todo se queda en el móvil
+- El tiempo lo elegís vosotros
+- No puntúa cómo habla
+
+## Hola Ilo en cifras
+
+- **0 €** Todo incluido. Sin compras ni suscripciones.
+- **0** datos fuera del dispositivo. Sin cuentas ni conexión.
+- **2 mapas** y 16 paradas: el Bosque Mudo y la Montaña del Eco.
+- **160** tarjetas para contar, de una palabra a una conversación.
+- **6–30 min** al día. Lo elegís vosotros, y termina solo.
+
+## ¿Os suena alguna de estas?
+
+Cada niño habla a su manera. Hola Ilo no pone etiquetas: propone un rato de juego en el que nadie le examina.
+
+«A veces se le atascan las palabras y prefiere callarse.» En el bosque no hay prisa. Ilo espera, también se atasca a veces y sigue con calma. Y su luz se enciende con cualquier voz.
+
+«Habla muy deprisa y le cuesta esperar su turno.» Hay juegos de turnos, de escuchar y de esperar una señal. Y un bastón de la palabra que pasa de mano en mano.
+
+«Le da vergüenza contar sus cosas delante de otros.» Primero se lo cuenta a Ilo, a solas, sin público. Después se lleva una misión pequeña para contárselo a alguien de casa.
+
+> «Hoy vamos a… a… a la charca. Uy, me he atascado un poco. No pasa nada. ¡Vamos a la charca!»
+
+Ilo no juzga cómo habla nadie. Una parada se completa haciéndola, nunca por hablar «bien».
+
+## Un rato al día, en tres pasos
+
+### Elegís el tiempo
+
+De 6 a 30 minutos al día, en la zona de adultos. El niño no ve ningún reloj, y ningún juego se corta a medias.
+
+### Juega y habla con Ilo
+
+Primero cuenta algo con una tarjeta. Después, las paradas del mapa: juegos de voz, de manos y personajes a los que contarles cosas.
+
+### Ilo acampa y él se lo cuenta a alguien
+
+Cumplido el tiempo, se acabó por hoy. Se lleva una misión: «Cuenta en la cena algo divertido del cole». Lo importante pasa después.
+
+## Dos mapas, 16 paradas y mucho que contar
+
+El Bosque Mudo está tapado por la Niebla Callada. Al jugar se enciende el camino. Cuando el bosque despierta, se abre la Montaña del Eco. Son pantallas reales de la app.
+
+**El Bosque Mudo**: Un mapa tapado por la niebla. Cada parada es un juego corto que enciende el camino.
+
+**«Cuéntame, Ilo»**: La primera luz de cada día: una tarjeta y una pregunta. Vale lo que diga y como lo diga.
+
+**Brasa, la dragona**: Elige un regalo para ella y luego se lo cuenta. Los personajes tienen su historia.
+
+**La Montaña del Eco**: El segundo mapa: un robot averiado, un yeti con vozarrón y un viento con mucha prisa.
+
+**El tren de la mina**: Un vagón por trocito: se toca mientras se dice. Ilo va primero.
+
+**El faro de las nieves**: Empezar suave: la lámpara sube mientras suena la voz.
+
+**Trueno, el yeti**: Tiene un vozarrón y le da corte hablar. Se le cuentan cosas y acaba gritando con ganas.
+
+**El observatorio**: Repetir constelaciones, cada vez un poco más largas, y ponerles nombre.
+
+**La guarida**: Sus amigos, los tesoros que eligió y su rango de explorador. Nada sale al azar.
+
+**El campamento**: Cumplido el tiempo, Ilo acampa: «¿Cómo te has sentido hablando hoy?». Y una misión para casa.
+
+- **Todo se puede hacer tocando** si un día no apetece usar la voz.
+- **Ningún fallo es del niño:** si un juego no sale, Ilo lo enseña otra vez.
+- **Funciona sin leer:** Ilo lo explica todo con su voz.
+
+## Cada juego está ahí por algo
+
+Nada es relleno. Cada pieza tiene una razón y una fuente publicada. Y donde solo tenemos una hipótesis, lo decimos.
+
+### Contar, de una palabra a una conversación
+
+«Cuéntame, Ilo» abre cada día con una tarjeta y una pregunta. Hay 160 tarjetas en cinco niveles: una palabra, una frase, una historia y, al final, una conversación pasándose el bastón de la palabra. El nivel lo elegís vosotros.
+
+[Por qué así](https://holailo.com/ciencia.html#p-cuentame)
+
+### Juegos de voz
+
+Decir palabras a trocitos con el tren de la mina, empezar suave para encender el faro y decir frases a cámara lenta y a coro con el eco. La app solo sabe si hay voz: no mide ni corrige.
+
+[Su base y sus límites](https://holailo.com/ciencia.html#p-montana)
+
+### Turnos y escucha
+
+Esperar la señal, escuchar a un personaje y responderle, y pasarse el bastón de la palabra en el modo «juntos».
+
+[Por qué así](https://holailo.com/ciencia.html#p-adulto)
+
+### Hablar sin miedo
+
+Ilo también se atasca y sigue. Al Señor Chitón, que manda callar, se le cuentan tres cosas. Y cada día, una pregunta: «¿Cómo te has sentido hablando hoy?».
+
+[Por qué así](https://holailo.com/ciencia.html#p-atasca)
+
+### Atención y memoria, jugando
+
+Luces fugadas, caminos de nenúfares y constelaciones. Son solo juegos: no hay estudios que muestren que mejoren algo fuera de ellos, y por eso no lo prometemos.
+
+[Lo que no sabemos](https://holailo.com/ciencia.html#no-sabemos)
+
+### Llevarlo a la vida real
+
+33 misiones pequeñas para hablar con alguien de casa. Lo que se practica en una pantalla no llega solo a la vida diaria: por eso cada día acaba fuera de ella.
+
+[Por qué así](https://holailo.com/ciencia.html#p-fuera)
+
+**Práctica para mucho tiempo.** Cada día vuelve un entrenamiento de voz de un par de minutos, con palabras y frases nuevas. A los amigos se les puede visitar para contarles algo. Y cada práctica suma en el cuaderno de explorador, con rangos e insignias que el niño elige. No cuenta días seguidos: lo ganado no se pierde.
+
+## Todos los controles, en una zona solo para adultos
+
+Detrás de un código o de Face ID. El niño nunca ve ajustes, compras, enlaces ni anuncios. Probad aquí algunos de los ajustes: así se comporta la app.
+
+**Tiempo al día**
+
+Un día corto: «Cuéntame, Ilo» y una parada. A los 6 minutos, Ilo acampa hasta mañana.
+
+A los 10 minutos, Ilo acampa hasta mañana. Nunca corta un juego a medias y el niño no ve ningún reloj.
+
+A los 15 minutos, Ilo acampa. Da para contar, un entrenamiento de voz y un par de paradas.
+
+A los 20 minutos, Ilo acampa. Para los días con más ganas.
+
+El máximo: media hora. Después, Ilo acampa igual, hasta mañana.
+
+**Jugar juntos**
+
+Apagado: juega a solas con Ilo, y al acabar se lleva una misión para contarle algo a alguien.
+
+Encendido: un adulto al lado, con su papel en cada juego y un consejo del día.
+
+**Cuaderno de voces**
+
+Apagado, como viene: no se guarda ninguna voz. El micrófono solo sabe si alguien habla.
+
+Encendido por un adulto: guarda su voz cuando cuenta algo, solo en el dispositivo. Él lo sabe siempre y tiene un botón «No guardes esto».
+
+**Juegos de voz de la montaña**
+
+Encendidos, como vienen: el tren, el faro y el eco forman parte del camino.
+
+Apagados: desaparecen del mapa y la aventura sigue entera sin ellos.
+
+**Bajo estímulo**
+
+Apagado: el bosque con sus luces y su movimiento.
+
+Encendido: menos partículas, colores más suaves y sin movimiento de fondo.
+
+Y además: hora de acostarse, volumen de la voz, la música y los efectos, nivel de las tarjetas, palabras de casa, semana ligera, recordatorio para el adulto y borrado total.
+
+- **Zona de adultos con barrera**: Ajustes, diario, guía e informe, detrás de un código o de Face ID.
+- **Descanso antes de dormir**: Decís a qué hora se acuesta. En la hora anterior, la aventura no se abre.
+- **Diario e informe de una página**: Lo que contó, cuánto habló y cómo dijo sentirse. Para vosotros, o para llevarlo a consulta.
+- **Plan de práctica, opcional**: Todo viene preparado. Si queréis, o si lo quiere vuestro logopeda, se ajusta en tres minutos.
+
+### Lo que el niño nunca ve
+
+- Anuncios
+- Compras
+- Enlaces
+- Relojes
+- Notas
+- Rachas
+- Premios al azar
+- Notificaciones
+
+## Lo más importante pasa fuera de la pantalla
+
+Lo que se practica en una pantalla no llega solo a la vida real. Por eso media Hola Ilo es para vosotros: ideas concretas, de una en una, y casi todas sin móvil.
+
+### Ratito juntos
+
+Cinco minutos de juego sin pantallas, de 3 a 5 veces por semana. Él elige y tú le sigues. Con una idea distinta cada día.
+
+### Una cápsula por semana
+
+Dos minutos y una sola acción: esperar sin terminar sus palabras, o cambiar «despacio» por «no hay prisa, te escucho». Con un pequeño ensayo.
+
+### Casa, colegio y abuelos
+
+Una tarjeta para abuelos y canguros, una carta para el colegio y señales para saber cuándo conviene consultar. Todos con las mismas pautas.
+
+## Las dudas que tendríamos nosotros
+
+Una app más, para un niño, y encima con micrófono. Es normal desconfiar. Aquí van las pegas más habituales, con respuestas que podéis comprobar.
+
+[Ver todas las preguntas](https://holailo.com/preguntas.html)
+
+### ¿Más pantalla? Ya pasa bastante tiempo con el móvil
+
+Es la pega más razonable, y la app está hecha alrededor de ella.
+
+- **El tiempo lo elegís vosotros:** 6, 10, 15, 20 o 30 minutos al día. Al cumplirse, Ilo acampa hasta mañana y no hay forma de seguir jugando.
+- **Lejos de la hora de dormir:** en la hora antes de acostarse, la aventura no se abre.
+- **Acaba fuera de la pantalla:** cada día termina con una misión para contarle algo a alguien de casa.
+- **La mitad es sin móvil:** los ratitos juntos, las cápsulas y las ideas para casa son para vosotros.
+
+### ¿Y si se engancha?
+
+No usamos ninguno de los trucos que enganchan. No hay rachas de días seguidos, ni premios al azar, ni notificaciones para el niño, ni mascotas tristes si no juega, ni relojes a la vista. Lo ganado no se pierde por faltar un día. El recordatorio, si lo activáis, le llega al adulto.
+
+Y la app termina sola: cuando se cumple el tiempo que habéis elegido, Ilo acampa. Sin «una más».
+
+### ¿No hará que se fije más en cómo habla?
+
+Ninguna pantalla puntúa cómo habla. Las paradas se completan haciéndolas, nunca por hablar «bien», y vale lo que diga y como lo diga. La luz de Ilo se enciende con cualquier voz.
+
+Además, Ilo también se atasca a veces y sigue con calma. Y si un juego no sale, la culpa nunca es del niño: Ilo lo enseña otra vez.
+
+### ¿La app escucha o graba a mi hijo?
+
+El micrófono solo sirve para saber *si hay voz* y encender la luz de Ilo. No reconoce palabras, no analiza cómo habla y no identifica quién habla.
+
+No se guarda nada salvo que un adulto active el **cuaderno de voces**, que viene apagado. Si lo activáis, las grabaciones se quedan en el dispositivo, el niño lo sabe siempre (Ilo se lo dice y hay una señal visible) y tiene un botón «No guardes esto». [Política de privacidad](https://holailo.com/privacidad.html).
+
+### ¿Sustituye al logopeda?
+
+No. Hola Ilo no es un tratamiento, no diagnostica y no decide nada. Si vais a logopedia, sirve para practicar en casa lo que os haya indicado y para llevarle un informe de una página. Si no vais, funciona entera como juego de conversación, e incluye señales para saber cuándo conviene consultar.
+
+### ¿Está demostrado que funciona?
+
+No, y preferimos decirlo claro: todavía no hay estudios sobre Hola Ilo. Lo que sí hay es una base publicada para cada pieza de la app, con su nivel de evidencia y con lo que es solo hipótesis nuestra. Está todo en [La ciencia detrás de Hola Ilo](https://holailo.com/ciencia.html).
+
+Cuando hagamos estudios, publicaremos los resultados, sean buenos o malos.
+
+### ¿Por qué es gratis? ¿Dónde está el truco?
+
+No hay truco. No hay anuncios, ni compras dentro de la app, ni venta de datos: no podríamos venderlos porque no los recibimos. Es un proyecto independiente y pequeño, con costes muy bajos.
+
+Más adelante puede haber contenido nuevo de pago. Todo lo que tenéis hoy seguirá siendo gratis.
+
+### ¿Para qué edad es? ¿No será demasiado infantil?
+
+Los juegos están hechos sobre todo para niños de 6 a 9 años, aunque no hay límite. La estética es de aventura: mapas, exploradores, rangos, insignias y una película final con lo que eligió. No es una app de guardería.
+
+## Hecha para que la podáis revisar por dentro
+
+No os pedimos que os fieis. Cada promesa de esta página se puede comprobar en la propia app, en diez minutos.
+
+- **Sin conexión, sin cuentas**: No hay servidores. Lo que pasa en el bosque se queda en el dispositivo. *Comprobadlo: funciona entera en modo avión.*
+- **El micrófono no entiende**: Solo sabe si hay voz. No reconoce palabras, no cuenta atascos, no identifica a nadie y no deduce emociones.
+- **Sin anuncios ni compras**: Ni rastreadores, ni código de terceros. Ilo nunca le habla de dinero a vuestro hijo.
+- **Cada decisión, con su fuente**: Con su nivel de evidencia y con lo que es solo hipótesis. [La ciencia detrás de Hola Ilo](https://holailo.com/ciencia.html).
+- **Sin trucos para enganchar**: Sin rachas, sin premios sorpresa y sin mascotas tristes. Y termina sola cada día.
+- **Accesible por diseño**: Sin leer, todo tocando, bajo estímulo y auditoría automática de accesibilidad en cada versión.
+
+### Comprobadlo vosotros mismos
+
+No hace falta creernos. La propia app os enseña cada protección con el estado que tiene en ese momento, y os deja enviar esa ficha a vuestro logopeda o al colegio.
+
+1. **Poned el modo avión** y jugad: no cambia nada.
+2. **Mirad la etiqueta de privacidad** de la ficha del App Store: «No se recopilan datos».
+3. **Abrid «Garantías y controles»** en la zona de adultos: cada protección, con su estado.
+4. **Probad la aventura de muestra** y el informe de ejemplo, sin guardar nada.
+
+## Familias, profesionales e instituciones
+
+La misma app, explicada con el detalle que necesita cada uno.
+
+### Familias
+
+Con logopeda o sin él. La app funciona entera desde el primer día, sin configurar nada.
+
+- Jugar a solas con Ilo, o juntos
+- Guía, cápsulas y ratitos sin pantalla
+- Señales para saber cuándo consultar
+
+[Preguntas de familias](https://holailo.com/preguntas.html#familias)
+
+### Logopedas
+
+Un complemento para la práctica entre sesiones que no decide nada por su cuenta.
+
+- Plan de práctica opcional, en 3 minutos
+- Informe de una página, sin interpretaciones
+- Aventura de muestra y ficha imprimible
+
+[Página para logopedas](https://holailo.com/logopedas.html)
+
+### Colegios, asociaciones e instituciones
+
+Un dosier para evaluarla: finalidad, datos, accesibilidad, evidencia y límites.
+
+- Sin datos que tratar ni contratos
+- Sin coste ni licencias
+- Abiertos a pilotos y evaluación independiente
+
+[Dosier para instituciones](https://holailo.com/instituciones.html)
+
+## Hola Ilo es gratis
+
+La logopedia privada no está al alcance de todos. Lo que ayuda en casa no debería depender de pagar.
+
+**Sin letra pequeña.** No hay anuncios, ni compras dentro de la app, ni cuentas. Más adelante puede haber contenido nuevo de pago: todo lo que tenéis hoy seguirá siendo gratis.
+
+Todo incluido
+
+**0 €** sin compras ni suscripciones
+
+- Las dos aventuras: el Bosque Mudo y la Montaña del Eco
+- Las 160 tarjetas y todos los juegos de voz
+- Cápsulas, guía, ratitos juntos y señales de alarma
+- Kits para abuelos y para el colegio
+- Plan de práctica, diario de evolución e informe de una página
+- Jugar a solas con Ilo o juntos, y el cuaderno de voces
+
+## Lo que Hola Ilo no es
+
+- **No es un tratamiento** y no sustituye al logopeda ni al pediatra. Si lleva tiempo atascándose o lo pasa mal al hablar, consultad con ellos.
+- **No diagnostica** y no cuenta atascos. Ninguna pantalla puntúa cómo habla vuestro hijo.
+- **No promete fluidez.** Nuestro objetivo es que tenga ganas de contar y no deje de hacerlo por miedo.
+- **No está probada todavía.** No hay estudios que muestren que Hola Ilo funciona. Cuando los hagamos, publicaremos los resultados, sean buenos o malos.
+
+## Hola Ilo ya está en el App Store, para iPhone y iPad
+
+Gratis y completa, sin anuncios ni compras. De momento, en España, con iOS 26 o posterior.
+
+**¿Tenéis Android?** La versión para Android llegará más adelante. Escribidnos y os avisaremos cuando salga, una sola vez, sin boletines.
+
+El botón de Android abre vuestro correo con el asunto ya escrito. Solo usaremos vuestra dirección para avisaros del lanzamiento, y la borraremos después. [Más detalles](https://holailo.com/privacidad.html#web).

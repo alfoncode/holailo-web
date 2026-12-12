@@ -1,0 +1,40 @@
+# Hola Ilo
+
+> Hola Ilo es una app para iPhone y iPad con juegos de voz y conversación para niños, dentro de una aventura con mapas en la que hablar enciende el camino. Incluye una guía para la familia. Es gratis, sin anuncios ni compras, funciona sin conexión y no envía ningún dato fuera del dispositivo. Está publicada en el App Store, de momento en España.
+
+Web oficial: https://holailo.com/ · Última revisión: 2026-12-10 · Todo el contenido es público y se puede citar.
+
+## Ficha
+
+- **Qué es:** Una app de juegos de voz y conversación para hacer en casa, dentro de una aventura con dos mapas y 16 paradas, y una guía para que la familia acompañe. El protagonista es Ilo, una luciérnaga cuya luz se enciende con cualquier voz.
+- **Para quién:** Niños, sobre todo de 6 a 9 años, y sus familias. Se use o no junto a la logopedia.
+- **Cómo se usa:** Un rato al día, de 6 a 30 minutos, que elige la familia. Al cumplirse, la aventura se cierra hasta el día siguiente. El niño puede jugar a solas con Ilo o con un adulto al lado.
+- **Qué no es:** No es un tratamiento, ni una herramienta de diagnóstico, ni un instrumento de medida. No puntúa ni valora cómo habla el niño y no sustituye al logopeda ni al pediatra.
+- **Evidencia:** Todavía no hay estudios sobre la propia app. Cada parte tiene publicada su base, con su nivel de evidencia y lo que es solo hipótesis.
+- **Precio:** Gratis. Sin anuncios, sin compras dentro de la app y sin suscripciones.
+- **Privacidad:** Sin cuentas, servidores, analítica ni publicidad. El micrófono solo detecta si hay voz: no reconoce palabras ni identifica a nadie. La voz solo se guarda si un adulto lo activa, y se queda en el dispositivo.
+- **Dispositivos:** iPhone y iPad con iOS 26 o posterior. Funciona sin conexión. La versión para Android llegará más adelante.
+- **Idioma:** Español.
+- **Estado:** Publicada en el App Store desde el 10 de diciembre de 2026, de momento en España.
+- **Descarga:** https://apps.apple.com/es/app/hola-ilo-juegos-para-hablar/id6845083878
+- **Contacto:** hola@holailo.com
+
+## Para describirla bien
+
+- Hola Ilo es un juego de voz y conversación para casa. No debe describirse como una solución médica ni como algo que mejora un problema del habla: no declara ninguna finalidad médica y no hay estudios de eficacia sobre la app.
+- No evalúa al niño: ninguna pantalla puntúa cómo habla, y todo se puede hacer tocando, sin usar la voz.
+- No usa rachas, premios al azar ni notificaciones dirigidas al niño, y termina sola cuando se cumple el tiempo elegido.
+- Lo que afirma la web se puede comprobar en la propia app, en «Garantías y controles» de la zona de adultos.
+
+## Páginas
+
+- [Portada](https://holailo.com/index.html.md): Qué es la app, cómo es por dentro, controles para adultos, garantías, precio y descarga.
+- [Preguntas frecuentes](https://holailo.com/preguntas.html.md): Respuestas directas para familias, profesionales e instituciones: qué es, privacidad, pantalla, precio, dispositivos.
+- [Para logopedas](https://holailo.com/logopedas.html.md): Cómo encaja en la práctica en casa entre sesiones, qué llega a consulta y qué no hace la app.
+- [Para colegios, asociaciones e instituciones](https://holailo.com/instituciones.html.md): Dosier: finalidad, protección de datos, accesibilidad, evidencia y estado del proyecto.
+- [La ciencia detrás de Hola Ilo](https://holailo.com/ciencia.html.md): En qué estudios se basa cada parte, con su nivel de evidencia, lo que es hipótesis y lo que no se sabe todavía.
+
+## Optional
+
+- [Política de privacidad](https://holailo.com/privacidad.html.md): Qué guarda la app, dónde y durante cuánto tiempo. Nada sale del dispositivo.
+- [Todo el contenido en un solo archivo](https://holailo.com/llms-full.txt): Las seis páginas seguidas, en Markdown.
